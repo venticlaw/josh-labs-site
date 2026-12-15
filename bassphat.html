@@ -14,9 +14,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261116-hig">
+    <link rel="stylesheet" href="css/site.css?v=20261214-launch">
   </head>
-  <body>
+  <body class="launch-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -32,83 +32,61 @@
       </nav>
     </header>
     <main id="main-content" tabindex="-1">
-      <section class="section hero product-hero">
-        <div>
-          <p class="eyebrow">macOS Audio Unit - Logic Pro release</p>
-          <h1>BassPhat.</h1>
-          <p class="lede">Low-end translation for producers who need bass to feel expensive without turning the session into mud.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="downloads.html">Beta Access</a>
-            <a class="button secondary" href="plugin-suite.html">Bundle with Your Mix Trash</a>
-          </div>
-          <p class="small-note">This release supports Logic Pro on macOS. Ableton Live support is planned, but is not included or validated for launch.</p>
-        </div>
-        <aside class="hero-media">
-          <div class="logo-crop product-logo-crop">
-            <img src="assets/plugins/bass-phat-official-plaque.png" alt="BassPhat logo" width="1040" height="658">
-          </div>
-        </aside>
-      </section>
-
-      <section class="section" aria-label="Lite and Full editions">
-        <div class="price-strip edition-strip">
-          <div><span>Lite</span><strong>Tracked beta access</strong></div>
-          <div><span>Full</span><strong>$59</strong></div>
-          <div><span>Suite (both plugins)</span><strong>$99</strong></div>
-        </div>
-        <p class="small-note">Paid access is not open yet. Logic Pro on macOS only; Ableton Live is pending and not supported.</p>
-      </section>
-
-      <section class="section feature-grid" aria-label="BassPhat features">
-        <article><span>01</span><h3>Weight</h3><p>Add low-end body without blindly boosting every bass frequency.</p></article>
-        <article><span>02</span><h3>Color</h3><p>Harmonic generation helps bass read beyond big speakers.</p></article>
-        <article><span>03</span><h3>Focus</h3><p>Aim the bass enhancement where the record needs it.</p></article>
-        <article><span>04</span><h3>Sub discipline</h3><p>Keep the deepest low end centered and usable.</p></article>
-      </section>
-
-      <section class="section coach-section bass-story-section" aria-label="BassPhat positioning">
-        <div class="coach-copy bass-story-copy">
-          <p class="eyebrow">Low-end that translates</p>
-          <h2>BassPhat is not another “make it louder” bass knob.</h2>
-          <p>It is a low-end decision tool: add weight where the record needs confidence, add harmonics where the bass needs to be heard, and keep the sub disciplined enough to make it out of the studio alive.</p>
-        </div>
-        <div class="coach-grid">
-          <article>
-            <span>Weight</span>
-            <h3>Make the low end feel intentional.</h3>
-            <p>Bass should feel powerful because it is shaped, not because the whole bottom octave got shoved up.</p>
-          </article>
-          <article>
-            <span>Read</span>
-            <h3>Help bass speak on smaller systems.</h3>
-            <p>Harmonic color gives listeners something to hear when pure sub energy disappears.</p>
-          </article>
-          <article>
-            <span>Control</span>
-            <h3>Keep the floor from swallowing the song.</h3>
-            <p>Focus and sub discipline keep the record punchy instead of bloated, blurry, or fragile.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="band">
-        <div class="section split">
-          <div>
-            <p class="eyebrow">How it helps</p>
-            <h2>Make bass feel bigger because it is better controlled.</h2>
-          </div>
-          <div class="panel">
-            <ul class="check-list compact-list">
-              <li><strong>Weight:</strong> add body where the bass needs to feel present.</li>
-              <li><strong>Color:</strong> use harmonics so bass can speak on smaller speakers.</li>
-              <li><strong>Focus:</strong> aim the enhancement instead of boosting everything.</li>
-              <li><strong>Sub discipline:</strong> keep the lowest energy centered and usable.</li>
-            </ul>
-            <div class="hero-actions">
-              <a class="button primary" href="downloads.html">Download Status</a>
-              <a class="button secondary" href="blog/bassphat-low-end-translates.html">Read the Low-End Note</a>
+      <section class="launch-hero bassphat-launch">
+        <div class="section launch-layout">
+          <div class="launch-copy">
+            <h1>Bass<span>Phat.</span></h1>
+            <p class="lede">Give your 808s, kicks and bass the weight and harmonics to hold up on smaller speakers.</p>
+            <div class="hero-actions launch-actions">
+              <a class="button primary" href="downloads.html#request-access">Request Lite beta access</a>
             </div>
+            <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
+            <p class="launch-availability">Full · $59 one-time purchase · Sales closed</p>
           </div>
+          <figure class="editor-preview">
+            <img src="assets/plugins/bassphat-full-editor.jpg" alt="BassPhat Full editor with controls for PHAT, Color, Focus, Drive, Sub Lock and Output, plus a low-frequency scope." width="1060" height="745" fetchpriority="high">
+            <figcaption><a class="editor-detail-link" href="assets/plugins/bassphat-full-editor.jpg">View the full-size BassPhat editor</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section lineup-section bassphat-editions" aria-labelledby="editions-title">
+        <div class="section-head"><h2 id="editions-title">Editions and availability</h2></div>
+        <div class="lineup-grid">
+          <article class="lineup-card">
+            <h3>BassPhat Lite</h3>
+            <p class="edition-status edition-beta">Beta by request</p>
+            <p>Try the core bass-shaping controls.</p>
+          </article>
+          <article class="lineup-card">
+            <h3>BassPhat Full</h3>
+            <p class="edition-status">$59 one-time purchase · Sales closed</p>
+            <p>Add Drive, output control and a wider shaping range.</p>
+          </article>
+          <article class="lineup-card">
+            <h3>Plugin Suite</h3>
+            <p class="edition-status">Listed price $99 · Sales closed</p>
+            <p>Includes BassPhat Full and Your Mix Trash Full.</p>
+            <a class="button secondary" href="plugin-suite.html">Compare the Suite</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section lineup-section" aria-labelledby="controls-title">
+        <div class="section-head"><h2 id="controls-title">Shape the low end in Logic</h2></div>
+        <div class="lineup-grid">
+          <article class="lineup-card control-card"><h3>PHAT</h3><p>Set how much low-end weight you add to an 808, kick, or bass.</p></article>
+          <article class="lineup-card control-card"><h3>Color and Focus</h3><p>Blend in harmonics for smaller speakers and choose where the enhancement sits.</p></article>
+          <article class="lineup-card control-card"><h3>Sub Lock</h3><p>Keep the deepest frequencies centered. Use the Sub View to see what’s happening below 120 Hz.</p></article>
+        </div>
+      </section>
+
+      <section class="section lineup-section" aria-labelledby="bass-help">
+        <div class="section-head"><h2 id="bass-help">Get set up</h2></div>
+        <div class="launch-links">
+          <a class="button secondary" href="compatibility.html">Check compatibility</a>
+          <a class="button secondary" href="install-help.html">Install in Logic Pro</a>
+          <a class="button secondary" href="blog/bassphat-low-end-translates.html">Read the low-end guide</a>
         </div>
       </section>
     </main>
@@ -117,6 +95,6 @@
       <span class="rights-note">Software, plugin interfaces, copy, logos, and brand assets are protected by copyright and other applicable rights. Unauthorized copying, resale, redistribution, or modification is prohibited except where permitted by law.</span>
       <span><a href="support.html">Support</a></span>
     </footer>
-    <script src="js/site.js"></script>
+    <script src="js/site.js?v=20261214-launch"></script>
   </body>
 </html>

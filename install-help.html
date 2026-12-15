@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261116-hig">
+    <link rel="stylesheet" href="css/site.css?v=20261214-launch">
   </head>
-  <body>
+  <body class="launch-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -35,48 +35,25 @@
       </nav>
     </header>
     <main id="main-content" tabindex="-1">
-      <section class="section hero product-hero">
-        <div>
-          <p class="eyebrow">Mac plugin install</p>
-          <h1>Know what should happen before you open the DAW.</h1>
-          <p class="lede">The beta install path is Mac-first. Public installers are not live yet; these notes define the quality bar for a smooth user experience.</p>
+      <section class="section access-layout" aria-labelledby="install-title">
+        <div class="launch-copy">
+          <h1 id="install-title">Install BassPhat in Logic Pro</h1>
+          <p class="lede">Have your Fix Your Sound installer package ready before you start.</p>
         </div>
-        <aside class="panel">
-          <p class="eyebrow">Send support this</p>
-          <ul class="check-list compact-list">
-            <li>Product name and Lite or Full version.</li>
-            <li>macOS version and Mac chip type.</li>
-            <li>DAW name and version.</li>
-            <li>Screenshot of the plugin scan or error.</li>
-          </ul>
+        <aside class="access-status" aria-labelledby="install-access">
+          <h2 id="install-access">Need an installer?</h2>
+          <p>Approved Lite testers receive download instructions. Full sales are closed.</p>
+          <div class="launch-links"><a class="button secondary" href="downloads.html#request-access">Request Lite beta access</a></div>
         </aside>
       </section>
-      <section class="section product-grid" aria-label="Install checklist">
-        <article class="product-card"><div class="copy"><p class="eyebrow">Step 1</p><h3>Install</h3><p>Run the approved installer package, then restart the DAW before looking for the plugin.</p></div></article>
-        <article class="product-card"><div class="copy"><p class="eyebrow">Step 2</p><h3>Scan</h3><p>Restart Logic Pro so it scans the newly installed Audio Unit, then check Plug-In Manager.</p></div></article>
-        <article class="product-card"><div class="copy"><p class="eyebrow">Step 3</p><h3>Verify</h3><p>Open the plugin on audio, pass signal through it, save the session, close it, and reopen it.</p></div></article>
-      </section>
-
-      <section class="band">
-        <div class="section split">
-          <div>
-            <p class="eyebrow">Expected Mac locations</p>
-            <h2>The files should land where a DAW can scan them.</h2>
-          </div>
-          <div class="panel">
-            <ul class="check-list compact-list">
-              <li><strong>Audio Units:</strong> <code>/Library/Audio/Plug-Ins/Components/</code></li>
-              <li><strong>Support files:</strong> <code>/Library/Application Support/Fix Your Sound/</code></li>
-              <li><strong>Support screenshot:</strong> send the folder view or DAW scanner result if the plugin does not appear.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section support-grid">
-        <article class="support-card"><p class="eyebrow">Logic Pro pass</p><h3>Audio Units scan</h3><p>Restart Logic, open Plug-In Manager, confirm the plugin validates, insert it on an audio track, then save and reopen the session.</p></article>
-        <article class="support-card"><p class="eyebrow">Launch scope</p><h3>Logic Pro only</h3><p>Ableton Live support is planned after launch. Do not expect this release to appear in Ableton or other VST3 hosts.</p></article>
-        <article class="support-card"><p class="eyebrow">Need help</p><h3>Send details</h3><p>Include product, Lite or Full, macOS, Mac chip, DAW version, installer name, and a screenshot of the scan or error.</p></article>
+      <section class="section lineup-section" aria-labelledby="steps-title">
+        <div class="section-head"><h2 id="steps-title">Install and open</h2></div>
+        <ol class="install-steps">
+          <li><strong>Install the package.</strong> Quit Logic Pro, open the package, and follow the macOS Installer prompts.</li>
+          <li><strong>Let Logic scan the Audio Unit.</strong> Reopen Logic Pro and check Plug-In Manager if BassPhat does not appear.</li>
+          <li><strong>Open BassPhat.</strong> On an audio track, choose Audio FX → Audio Units → Fix Your Sound → BassPhat. Play audio to confirm the plug-in responds.</li>
+        </ol>
+        <div class="launch-links"><a class="button secondary" href="support.html">Get installation support</a></div>
       </section>
     </main>
     <footer class="site-footer">
@@ -84,6 +61,6 @@
       <span class="rights-note">Software, plugin interfaces, copy, logos, and brand assets are protected by copyright and other applicable rights. Unauthorized copying, resale, redistribution, or modification is prohibited except where permitted by law.</span>
       <span><a href="support.html">Support</a></span>
     </footer>
-    <script src="js/site.js"></script>
+    <script src="js/site.js?v=20261214-launch"></script>
   </body>
 </html>

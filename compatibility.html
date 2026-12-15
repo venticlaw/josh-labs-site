@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261116-hig">
+    <link rel="stylesheet" href="css/site.css?v=20261214-launch">
   </head>
-  <body>
+  <body class="launch-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -35,38 +35,25 @@
       </nav>
     </header>
     <main id="main-content" tabindex="-1">
-      <section class="section hero product-hero">
-        <div>
-          <p class="eyebrow">Mac-first support</p>
-          <h1>Compatibility is part of the beta promise.</h1>
-          <p class="lede">The first Fix Your Sound release supports Logic Pro on macOS through Audio Units. Ableton Live support is planned for a later release and is not included or validated for launch.</p>
+      <section class="section access-layout" aria-labelledby="compat-title">
+        <div class="launch-copy">
+          <h1 id="compat-title">Will BassPhat work on my Mac?</h1>
+          <p class="lede">This release is an Audio Unit for Logic Pro on macOS.</p>
+          <div class="hero-actions launch-actions"><a class="button primary" href="install-help.html">Install in Logic Pro</a></div>
         </div>
-        <aside class="panel">
-          <div class="metric-table">
-            <div><span>macOS</span><strong>Supported first</strong></div>
-            <div><span>Logic Pro AU</span><strong>Priority path</strong></div>
-            <div><span>Ableton Live</span><strong>Planned after launch</strong></div>
-            <div><span>Windows</span><strong>Not announced</strong></div>
-          </div>
+        <aside class="access-status" aria-labelledby="requirements-title">
+          <h2 id="requirements-title">BassPhat compatibility</h2>
+          <dl>
+            <div><dt>Host</dt><dd>Logic Pro on macOS</dd></div>
+            <div><dt>Format</dt><dd>Audio Unit (AU)</dd></div>
+            <div><dt>Other hosts and Windows</dt><dd>Outside this release</dd></div>
+          </dl>
         </aside>
       </section>
-      <section class="section support-grid">
-        <article class="support-card"><p class="eyebrow">Your Mix Trash</p><h3>Logic Pro AU</h3><p>Universal Lite and Full Audio Unit builds are packaged separately. Analysis runs inside the plugin with no background service.</p></article>
-        <article class="support-card"><p class="eyebrow">BassPhat</p><h3>Logic Pro AU</h3><p>Universal Lite and Full Audio Unit builds keep separate identities for a clean upgrade path.</p></article>
-        <article class="support-card"><p class="eyebrow">Plugin Suite</p><h3>Bundle install</h3><p>The suite should make both products available without hiding which installer added which plugin.</p></article>
-      </section>
-      <section class="band">
-        <div class="section split">
-          <div><p class="eyebrow">Ableton capability</p><h2>Planned after the Logic Pro launch.</h2></div>
-          <div class="panel">
-            <ul class="check-list compact-list">
-              <li><strong>Launch scope:</strong> macOS, Logic Pro, and Audio Unit only.</li>
-              <li><strong>Not included:</strong> the launch download does not promise or deliver Ableton Live support.</li>
-              <li><strong>Future validation:</strong> Live scan, UI, audio, automation, and save/reopen testing will happen before Ableton support is announced.</li>
-              <li><strong>Availability:</strong> no Ableton release date is promised yet.</li>
-            </ul>
-          </div>
-        </div>
+      <section class="section lineup-section" aria-labelledby="setup-title">
+        <div class="section-head"><h2 id="setup-title">Check your setup</h2></div>
+        <p class="launch-detail">For questions about your exact macOS or Logic Pro version, send both version numbers to support before installing.</p>
+        <div class="launch-links"><a class="button secondary" href="support.html">Ask about compatibility</a></div>
       </section>
     </main>
     <footer class="site-footer">
@@ -74,6 +61,6 @@
       <span class="rights-note">Software, plugin interfaces, copy, logos, and brand assets are protected by copyright and other applicable rights. Unauthorized copying, resale, redistribution, or modification is prohibited except where permitted by law.</span>
       <span><a href="support.html">Support</a></span>
     </footer>
-    <script src="js/site.js"></script>
+    <script src="js/site.js?v=20261214-launch"></script>
   </body>
 </html>

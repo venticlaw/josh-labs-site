@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261116-hig">
+    <link rel="stylesheet" href="css/site.css?v=20261214-launch">
   </head>
-  <body>
+  <body class="launch-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -36,131 +36,49 @@
     </header>
 
     <main id="main-content" tabindex="-1">
-      <section class="hero-home studio-hero">
-        <div class="studio-ambient" aria-hidden="true"></div>
-        <div class="section hero-content studio-hero-content">
-          <div class="hero-copy studio-copy">
-            <p class="eyebrow">Audio tools for real mixes</p>
-            <h1>Fix Your <span>Sound</span></h1>
-            <p class="lede">Audio tools for creators who want better ears, not blind presets. Diagnose the mix, control the low end, and learn why the next move matters before the bounce. The first release is built for Logic Pro on macOS.</p>
-            <div class="hero-actions">
-              <a class="button primary" href="downloads.html">Beta Access</a>
-              <a class="button secondary" href="plugin-suite.html">Explore Plugins</a>
+      <section class="launch-hero home-launch">
+        <div class="section launch-layout">
+          <div class="launch-copy">
+            <h1>Make your 808 <span>carry.</span></h1>
+            <p class="lede">BassPhat adds weight and harmonics so bass holds up on smaller speakers.</p>
+            <div class="hero-actions launch-actions">
+              <a class="button primary" href="bassphat.html">Explore BassPhat</a>
             </div>
-            <div class="studio-proof-strip" aria-label="Product focus">
-              <div><span class="signal-icon signal-wave"></span><strong>Real Problems</strong></div>
-              <div><span class="signal-icon signal-sliders"></span><strong>Focused Tools</strong></div>
-              <div><span class="signal-icon signal-target"></span><strong>Logic Pro AU</strong></div>
-            </div>
+            <p class="launch-compatibility">Logic Pro on macOS · Audio Unit</p>
           </div>
-
-          <div class="studio-console" aria-label="Fix Your Sound plugin interface preview">
-            <div class="console-card yms-console">
-              <div class="console-title">
-                <span class="mini-logo"><img src="assets/plugins/your-mix-trash-official-mark.png" alt=""></span>
-                <div>
-                  <span>Fix Your Sound Mix Intelligence</span>
-                  <strong>Your Mix <em>Trash</em></strong>
-                </div>
-              </div>
-              <div class="console-grid">
-                <div class="score-dial">
-                  <span>0</span>
-                  <small>/100</small>
-                  <strong>Mix Score</strong>
-                </div>
-                <div class="spectrum-panel">
-                  <div class="tabs" aria-hidden="true"><span>Spectrum</span><span>Loudness</span><span>Stereo</span><span>Dynamics</span></div>
-                  <div class="spectrum-graph">
-                    <span class="trace reference"></span>
-                    <span class="trace your-mix"></span>
-                    <i class="pin pin-one"></i>
-                    <i class="pin pin-two"></i>
-                    <i class="pin pin-three"></i>
-                  </div>
-                  <div class="issue-row" aria-hidden="true">
-                    <span>Sub / Low End</span>
-                    <span>Low Mids</span>
-                    <span>Presence</span>
-                    <span>Air</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="console-card bass-console">
-              <div class="console-title compact">
-                <strong>Bass<em>Phat</em></strong>
-                <span>Low end color</span>
-              </div>
-              <div class="bass-knob">
-                <span>35%</span>
-              </div>
-              <div class="mini-knob-row" aria-hidden="true">
-                <span>Color</span>
-                <span>Focus</span>
-                <span>Drive</span>
-              </div>
-              <div class="sub-view" aria-hidden="true"></div>
-            </div>
-          </div>
+          <figure class="editor-preview">
+            <img src="assets/plugins/bassphat-full-editor.jpg" alt="BassPhat Full editor with the orange PHAT dial, teal shaping controls, Sub Lock and a low-frequency scope." width="1060" height="745" fetchpriority="high">
+            <figcaption>BassPhat Full interface</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="section studio-products" id="products" aria-label="Products">
-        <div class="section-head studio-products-head">
-          <div>
-            <p class="eyebrow">Our plugins</p>
-            <h2>Tools for a better mix.</h2>
-          </div>
-            <p>Everything here is Fix Your Sound: mix intelligence, low-end control, and the bundle that puts both tools in one workflow.</p>
+      <section class="section lineup-section" id="products" aria-labelledby="products-title">
+        <div class="section-head">
+          <h2 id="products-title">The plug-ins</h2>
         </div>
-        <div class="product-grid studio-product-grid">
-        <article class="product-card studio-product-card">
-          <div class="product-badge product-badge-yms">
-            <img src="assets/plugins/your-mix-trash-official-mark.png" alt="Your Mix Trash logo" class="trash-mark">
-          </div>
-          <div class="copy">
-            <p class="eyebrow">Mix feedback</p>
-            <h3>Your Mix Trash</h3>
-            <p>Score the mix, surface problem areas, and explain why the fix matters with timestamped mix notes.</p>
-            <div class="actions">
-              <a class="button primary" href="downloads.html">Beta Access</a>
-              <a class="button secondary" href="your-mix-trash.html">Details</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="product-card studio-product-card">
-          <div class="product-badge product-badge-bass">
-            <img src="assets/plugins/bass-phat-official-plaque.png" alt="BassPhat logo">
-          </div>
-          <div class="copy">
-            <p class="eyebrow">Low-end color</p>
+        <div class="lineup-grid">
+          <article class="lineup-card">
+            <img class="lineup-mark" src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy">
             <h3>BassPhat</h3>
-            <p>Shape low end that translates: weight, harmonic read, focus, and mono-aware control for 808s, kicks, bass, and low-end groups.</p>
-            <div class="actions">
-              <a class="button primary" href="downloads.html">Beta Access</a>
-              <a class="button secondary" href="bassphat.html">Details</a>
+            <p>Shape the weight, harmonics and focus of 808s, kicks and bass.</p>
+            <a class="button secondary" href="bassphat.html">Explore BassPhat</a>
+          </article>
+          <article class="lineup-card">
+            <img class="lineup-mark" src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy">
+            <h3>Your Mix Trash</h3>
+            <p>Find mix problems and see when they happen with timestamped feedback.</p>
+            <a class="button secondary" href="your-mix-trash.html">Explore Your Mix Trash</a>
+          </article>
+          <article class="lineup-card">
+            <div class="lineup-pair" aria-hidden="true">
+              <img class="lineup-mark" src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy">
+              <img class="lineup-mark" src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy">
             </div>
-          </div>
-        </article>
-
-        <article class="product-card studio-product-card suite-card">
-          <div class="suite-logo-pair" aria-label="Your Mix Trash and BassPhat logos">
-            <span><img src="assets/plugins/your-mix-trash-official-mark.png" alt="" class="trash-mark"></span>
-            <span><img src="assets/plugins/bass-phat-official-plaque.png" alt=""></span>
-          </div>
-          <div class="copy">
-            <p class="eyebrow">Best value</p>
             <h3>Plugin Suite</h3>
-            <p>Get Your Mix Trash plus BassPhat for the current major versions and save $19 versus buying both separately.</p>
-            <div class="actions">
-              <a class="button primary" href="downloads.html">Beta Access</a>
-              <a class="button secondary" href="plugin-suite.html">Compare</a>
-            </div>
-          </div>
-        </article>
+            <p>Compare the bundle of BassPhat and Your Mix Trash.</p>
+            <a class="button secondary" href="plugin-suite.html">Explore the Suite</a>
+          </article>
         </div>
       </section>
 
@@ -263,6 +181,6 @@
       <span class="rights-note">Software, plugin interfaces, copy, logos, and brand assets are protected by copyright and other applicable rights. Unauthorized copying, resale, redistribution, or modification is prohibited except where permitted by law.</span>
       <span><a href="support.html">Support</a></span>
     </footer>
-    <script src="js/site.js"></script>
+    <script src="js/site.js?v=20261214-launch"></script>
   </body>
 </html>

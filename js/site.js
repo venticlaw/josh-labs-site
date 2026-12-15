@@ -2,25 +2,44 @@ const navToggle = document.querySelector("[data-nav-toggle]");
 const siteNav = document.querySelector("[data-site-nav]");
 
 if (navToggle && siteNav) {
+  const mobileNav = window.matchMedia("(max-width: 860px)");
+  const isOpen = () => navToggle.getAttribute("aria-expanded") === "true";
   const setOpen = (open) => {
     navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     siteNav.dataset.open = String(open);
   };
 
+  setOpen(false);
   navToggle.addEventListener("click", () => {
-    setOpen(navToggle.getAttribute("aria-expanded") !== "true");
+    setOpen(!isOpen());
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
+    if (event.key === "Escape" && isOpen()) {
       setOpen(false);
       navToggle.focus();
     }
   });
 
-  siteNav.addEventListener("click", (event) => {
-    if (event.target.closest("a")) {
+  document.addEventListener("click", (event) => {
+    if (isOpen() && !siteNav.contains(event.target) && !navToggle.contains(event.target)) {
       setOpen(false);
+    }
+  });
+
+  document.addEventListener("focusin", (event) => {
+    if (isOpen() && !siteNav.contains(event.target) && !navToggle.contains(event.target)) {
+      setOpen(false);
+    }
+  });
+
+  mobileNav.addEventListener("change", () => setOpen(false));
+
+  siteNav.addEventListener("click", (event) => {
+    if (isOpen() && event.target.closest("a")) {
+      setOpen(false);
+      navToggle.focus({ preventScroll: true });
     }
   });
 }
