@@ -2883,3 +2883,73 @@ table.comparison-table thead th {
     width: 100%;
   }
 }
+
+/* Warm studio palette shared by the brand, product, and support pages. */
+:root {
+  --ink: #181210;
+  --coal: #211714;
+  --panel: #2a1e19;
+  --panel-strong: #372720;
+  --paper: #fff6ee;
+  --muted: #cbbdb0;
+  --line: #6b51444f;
+  --orange: #ff9c7c;
+}
+
+body, .launch-page {
+  background: radial-gradient(ellipse at 75% 0%, #46291f, transparent 44rem), var(--ink);
+}
+
+.site-header {
+  background: #19120ff2;
+}
+
+.launch-hero {
+  --launch-orange: #ffbc93;
+  background: radial-gradient(ellipse at 63% 45%, #673928, transparent 70%), #211714;
+}
+
+.editor-preview img {
+  border-color: #795645;
+}
+.bassphat-page .launch-layout {
+  grid-template-columns: minmax(0, 1fr);
+  text-align: center;
+}
+.bassphat-page .launch-copy .lede {
+  margin-inline: auto;
+}
+.bassphat-page .launch-copy .eyebrow {
+  color: var(--launch-orange);
+}
+.bassphat-page .launch-actions {
+  justify-content: center;
+}
+.bassphat-page .editor-preview {
+  width: min(690px, 100%);
+  margin-inline: auto;
+}
+.bassphat-page .launch-copy h1 {
+  text-wrap: balance;
+}
+.bassphat-page [id] {
+  scroll-margin-top: 6rem;
+}
+.bassphat-page .lineup-grid {
+  margin-top: 1.25rem;
+}
+.bassphat-listening {
+  background: #291c17;
+}
+.bassphat-offer {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 3rem;
+}
+.bassphat-offer .bassphat-price {
+  color: var(--paper);
+  font-size: 2.3rem;
+  font-weight: 800;
+}
