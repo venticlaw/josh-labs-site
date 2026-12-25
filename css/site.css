@@ -2762,6 +2762,17 @@ table.comparison-table thead th {
   object-position: left center;
 }
 
+.lineup-mark-light {
+  background: #f6efe5;
+  border-radius: 4px;
+  object-position: center;
+}
+
+.product-logo-crop .trash-mark {
+  background: #f6efe5;
+  border-radius: 6px;
+}
+
 .lineup-pair {
   display: flex;
   gap: 6px;
