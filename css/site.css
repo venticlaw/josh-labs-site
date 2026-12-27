@@ -2964,3 +2964,22 @@ body, .launch-page {
   font-size: 2.3rem;
   font-weight: 800;
 }
+
+.field-sketch {
+  margin: 24px 0 32px;
+}
+
+.field-sketch img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d5c1ab;
+  border-radius: 10px;
+}
+
+.field-sketch figcaption {
+  margin-top: 9px;
+  color: #5c4c43;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
