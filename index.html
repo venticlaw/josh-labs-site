@@ -2,19 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com 'sha256-Igd7ztY2TfbAFgwwbZ8EDIQWWxcsXaN79KiCQWB4hnY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.facebook.com https://connect.facebook.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com 'sha256-5BzCPWmhrbTegbmxO+kPzio9MzYyaLsG0jbSAtGv0aA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
     <!-- Google tag installation test only -->
     <script>
-      if (new URLSearchParams(window.location.search).get('google_tag_test') === '1') {
+      const googleTagTest = new URLSearchParams(window.location.search).get('google_tag_test');
+      if (googleTagTest === '1' || googleTagTest === 'debug') {
+        const debugTest = googleTagTest === 'debug';
         window.dataLayer = window.dataLayer || [];
         function gtag() { window.dataLayer.push(arguments); }
         gtag('consent', 'default', {
-          analytics_storage: 'denied',
+          analytics_storage: debugTest ? 'granted' : 'denied',
           ad_storage: 'denied',
           ad_user_data: 'denied',
           ad_personalization: 'denied'
         });
         gtag('js', new Date());
+        if (debugTest) {
+          gtag('event', 'fys_tag_qa', {
+            send_to: 'G-DW6E1P5ZBN',
+            debug_mode: true
+          });
+        }
         const googleTag = document.createElement('script');
         googleTag.async = true;
         googleTag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXH55CMR';
