@@ -2941,6 +2941,7 @@ body, .launch-page {
   margin-inline: auto;
 }
 .bassphat-page .launch-copy h1 {
+  margin-inline: auto;
   text-wrap: balance;
 }
 .bassphat-page [id] {
