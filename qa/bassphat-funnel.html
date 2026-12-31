@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+YTKhes8o788RDbH7qsYs8d1wJWtLB2K2gffj7lIR/A=' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>BassPhat demo and checkout QA | Fix Your Sound</title>
+  <link rel="stylesheet" href="../css/site.css?v=20261231-hero">
+  <link rel="stylesheet" href="../css/bassphat-demos.css">
+  <script src="../js/bassphat-demos.js" defer></script>
+</head>
+<body class="launch-page bassphat-page">
+  <main class="section">
+    <h1>BassPhat demo and checkout QA</h1>
+    <p id="inactive">Open the designated test URL to run this check.</p>
+    <section id="test" hidden aria-label="Demo and checkout test">
+      <p>This test sends labeled GA4 debug events after Analytics opt-in. The Buy button opens the $59 listing. No payment is needed.</p>
+      <div class="hero-actions">
+        <button class="button secondary" id="decline" type="button">Decline analytics</button>
+        <button class="button secondary" id="allow" type="button">Allow analytics for this test</button>
+      </div>
+      <p id="status" role="status"></p>
+      <p>Queued QA events: <output id="events" aria-live="polite"></output></p>
+          <div class="bassphat-demo-grid">
+            <article class="lineup-card bassphat-demo" data-demo="808" aria-labelledby="demo-title-808">
+              <div>
+                <h3 id="demo-title-808">Hear the 808 note, not just the sub</h3>
+                <p>Listen for the pitch of the 808 in B. There’s more energy in the range above the sub, with the deepest bass about the same. Use BassPhat’s Color and Focus controls to shape where your 808 comes through.</p>
+              </div>
+              <div class="bassphat-demo-media">
+                <video controls playsinline preload="none" data-poster="../assets/demos/bassphat/bassphat-808-ab.jpg" aria-labelledby="demo-title-808">
+                  <source data-src="../assets/demos/bassphat/bassphat-808-ab.webm" type="video/webm">
+                  <source data-src="../assets/demos/bassphat/bassphat-808-ab.mp4" type="video/mp4">
+                </video>
+                <details>
+                  <summary>Listen to the 808 audio only</summary>
+                  <audio controls preload="none" data-src="../assets/demos/bassphat/bassphat-808-ab.mp3" aria-label="808 audio-only A/B"></audio>
+                  <a href="../assets/demos/bassphat/bassphat-808-ab.mp3" download>Download the 808 MP3</a>
+                </details>
+              </div>
+              <div class="bassphat-demo-buy">
+                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+                <p>Logic Pro on macOS · One-time purchase</p>
+              </div>
+            </article>
+            <article class="lineup-card bassphat-demo" data-demo="bass_guitar" aria-labelledby="demo-title-guitar">
+              <div>
+                <h3 id="demo-title-guitar">Give bass guitar a deeper sound</h3>
+                <p>Listen for more weight under the note and a softer edge in B. If your bass guitar already has plenty of bite, BassPhat gives you a way to shape the weight and character in one insert.</p>
+              </div>
+              <div class="bassphat-demo-media">
+                <video controls playsinline preload="none" data-poster="../assets/demos/bassphat/bassphat-bass-guitar-ab.jpg" aria-labelledby="demo-title-guitar">
+                  <source data-src="../assets/demos/bassphat/bassphat-bass-guitar-ab.webm" type="video/webm">
+                  <source data-src="../assets/demos/bassphat/bassphat-bass-guitar-ab.mp4" type="video/mp4">
+                </video>
+                <details>
+                  <summary>Listen to the bass guitar audio only</summary>
+                  <audio controls preload="none" data-src="../assets/demos/bassphat/bassphat-bass-guitar-ab.mp3" aria-label="Bass guitar audio-only A/B"></audio>
+                  <a href="../assets/demos/bassphat/bassphat-bass-guitar-ab.mp3" download>Download the bass guitar MP3</a>
+                </details>
+              </div>
+              <div class="bassphat-demo-buy">
+                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+                <p>Logic Pro on macOS · One-time purchase</p>
+              </div>
+            </article>
+          </div>
+
+    </section>
+  </main>
+  <script>
+(() => {
+  if (new URLSearchParams(location.search).get('qa') !== 'bassphat-funnel') return;
+
+  const preferenceKey = 'fys-bassphat-funnel-qa-analytics';
+  let allowed = false;
+  try { allowed = sessionStorage.getItem(preferenceKey) === 'allow'; } catch {}
+  const status = document.getElementById('status');
+  document.getElementById('inactive').hidden = true;
+  const test = document.getElementById('test');
+  test.hidden = false;
+
+  function setChoice(value) {
+    try { sessionStorage.setItem(preferenceKey, value); } catch {
+      status.textContent = 'This browser could not save the test choice.';
+      return;
+    }
+    location.reload();
+  }
+
+  document.getElementById('allow').addEventListener('click', () => setChoice('allow'));
+  document.getElementById('decline').addEventListener('click', () => setChoice('decline'));
+  status.textContent = allowed ? 'Analytics on for this test tab.' : 'Analytics off.';
+
+  const players = test.querySelectorAll('video, audio');
+  for (const player of players) {
+    if (player.dataset.poster) player.poster = player.dataset.poster;
+    if (player.dataset.src) player.src = player.dataset.src;
+    for (const source of player.querySelectorAll('source')) source.src = source.dataset.src;
+    player.load();
+  }
+  if (!allowed) return;
+
+  const measurementId = 'G-DW6E1P5ZBN';
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+  gtag('js', new Date());
+  const tag = document.createElement('script');
+  tag.async = true;
+  tag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXH55CMR';
+  document.head.append(tag);
+
+  const seen = new Set();
+  const audit = document.getElementById('events');
+  function mark(name, demo) {
+    const key = name + ':' + demo;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    audit.textContent = [...seen].join(' | ');
+    return true;
+  }
+  function details(demo) {
+    return { send_to: measurementId, debug_mode: true, item_id: 'bassphat', demo };
+  }
+
+  for (const player of players) {
+    player.addEventListener('playing', () => {
+      const demo = player.closest('[data-demo]').dataset.demo;
+      const name = 'fys_audio_demo_play_qa';
+      if (mark(name, demo)) gtag('event', name, details(demo));
+    });
+  }
+
+  for (const link of test.querySelectorAll('.bassphat-demo-buy .button')) {
+    link.addEventListener('click', event => {
+      const demo = link.closest('[data-demo]').dataset.demo;
+      const name = 'fys_checkout_handoff_qa';
+      if (!mark(name, demo)) return;
+      const payload = { ...details(demo), link_domain: new URL(link.href).hostname };
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+        gtag('event', name, payload);
+        return;
+      }
+      event.preventDefault();
+      let navigated = false;
+      function navigate() {
+        if (navigated) return;
+        navigated = true;
+        location.assign(link.href);
+      }
+      window.setTimeout(navigate, 700);
+      gtag('event', name, { ...payload, event_callback: navigate, event_timeout: 700 });
+    });
+  }
+})();
+</script>
+</body>
+</html>
