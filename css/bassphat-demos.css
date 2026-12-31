@@ -1,0 +1,65 @@
+.bassphat-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin-top: 1.5rem;
+}
+
+.bassphat-demo {
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.bassphat-demo h3 {
+  margin: 0 0 .5rem;
+  font-size: clamp(1.35rem, 2.35vw, 1.9rem);
+  text-wrap: balance;
+}
+
+.bassphat-demo video,
+.bassphat-demo audio {
+  display: block;
+  width: 100%;
+}
+
+.bassphat-demo video {
+  aspect-ratio: 16 / 9;
+  border-radius: .55rem;
+  background: #181210;
+}
+
+.bassphat-demo summary {
+  width: fit-content;
+  min-height: 44px;
+  align-content: center;
+  padding: .45rem 0;
+  cursor: pointer;
+}
+
+.bassphat-demo summary:focus-visible,
+.bassphat-demo details a:focus-visible {
+  outline: 2px solid #ffbc93;
+  outline-offset: 4px;
+}
+
+.bassphat-demo details a {
+  display: inline-block;
+  padding: .65rem 0;
+}
+
+.bassphat-demo-buy p {
+  margin: .4rem 0 0;
+  font-size: .875rem;
+}
+
+.bassphat-demo-guide {
+  margin: 1.5rem 0 0;
+}
+
+@media (max-width: 48rem) {
+  .bassphat-demo-grid {
+    grid-template-columns: 1fr;
+  }
+}

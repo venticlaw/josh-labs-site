@@ -20,6 +20,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/site.css?v=20261228-marketing">
+    <link rel="stylesheet" href="css/bassphat-demos.css">
+    <script src="js/bassphat-demos.js" defer></script>
     <script src="js/meta-pixel.js" defer></script>
   </head>
   <body class="launch-page bassphat-page">
@@ -46,7 +48,7 @@
             <p class="lede">Sounds great in the studio, then disappears on your phone? BassPhat helps your bass and 808s cut through on small speakers.</p>
             <div class="hero-actions launch-actions">
               <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
-              <a class="button secondary" href="#workflow">See how BassPhat works</a>
+              <a class="button secondary" href="#listening">Hear the BassPhat demos</a>
             </div>
             <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
             <p class="launch-availability">Buy once. Own your version forever.</p>
@@ -58,9 +60,58 @@
         </div>
       </section>
 
-      <!-- Use the same approved six-second, level-matched 808 excerpt as the ads.
-           Add the real off/on clips here and switch the hero CTA to the listening
-           demo once both clips have been verified on a phone. -->
+      <section class="band bassphat-listening" id="listening" aria-labelledby="listening-title">
+        <div class="section">
+          <div class="section-head"><h2 id="listening-title">Hear what changes at the same loudness.</h2></div>
+          <p class="launch-detail">Play either clip and listen as the same passage switches from A to B. Try it through your phone speaker.</p>
+          <div class="bassphat-demo-grid">
+            <article class="lineup-card bassphat-demo" aria-labelledby="demo-title-808">
+              <div>
+                <h3 id="demo-title-808">Hear the 808 note, not just the sub</h3>
+                <p>Listen for the pitch of the 808 in B. There’s more energy in the range above the sub, with the deepest bass about the same. Use BassPhat’s Color and Focus controls to shape where your 808 comes through.</p>
+              </div>
+              <div class="bassphat-demo-media">
+                <video controls playsinline preload="none" poster="assets/demos/bassphat/bassphat-808-ab.jpg" aria-labelledby="demo-title-808">
+                  <source src="assets/demos/bassphat/bassphat-808-ab.webm" type="video/webm">
+                  <source src="assets/demos/bassphat/bassphat-808-ab.mp4" type="video/mp4">
+                </video>
+                <details>
+                  <summary>Listen to the 808 audio only</summary>
+                  <audio controls preload="none" src="assets/demos/bassphat/bassphat-808-ab.mp3" aria-label="808 audio-only A/B"></audio>
+                  <a href="assets/demos/bassphat/bassphat-808-ab.mp3" download>Download the 808 MP3</a>
+                </details>
+              </div>
+              <div class="bassphat-demo-buy">
+                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+                <p>Logic Pro on macOS · One-time purchase</p>
+              </div>
+            </article>
+            <article class="lineup-card bassphat-demo" aria-labelledby="demo-title-guitar">
+              <div>
+                <h3 id="demo-title-guitar">Give bass guitar a deeper sound</h3>
+                <p>Listen for more weight under the note and a softer edge in B. If your bass guitar already has plenty of bite, BassPhat gives you a way to shape the weight and character in one insert.</p>
+              </div>
+              <div class="bassphat-demo-media">
+                <video controls playsinline preload="none" poster="assets/demos/bassphat/bassphat-bass-guitar-ab.jpg" aria-labelledby="demo-title-guitar">
+                  <source src="assets/demos/bassphat/bassphat-bass-guitar-ab.webm" type="video/webm">
+                  <source src="assets/demos/bassphat/bassphat-bass-guitar-ab.mp4" type="video/mp4">
+                </video>
+                <details>
+                  <summary>Listen to the bass guitar audio only</summary>
+                  <audio controls preload="none" src="assets/demos/bassphat/bassphat-bass-guitar-ab.mp3" aria-label="Bass guitar audio-only A/B"></audio>
+                  <a href="assets/demos/bassphat/bassphat-bass-guitar-ab.mp3" download>Download the bass guitar MP3</a>
+                </details>
+              </div>
+              <div class="bassphat-demo-buy">
+                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+                <p>Logic Pro on macOS · One-time purchase</p>
+              </div>
+            </article>
+          </div>
+          <p class="bassphat-demo-guide"><a class="editor-detail-link" href="blog/bassphat-low-end-translates.html">Read the low-end listening guide</a></p>
+        </div>
+      </section>
+
       <section class="section lineup-section" id="workflow" aria-labelledby="workflow-title">
         <div class="section-head"><h2 id="workflow-title">Shape the 808 in one insert.</h2></div>
         <p class="launch-detail">A saturation stage can add harmonics. BassPhat puts that decision alongside dedicated weight, focus, and sub centering controls, with output trim and Delta for checking what changed.</p>
@@ -68,17 +119,6 @@
           <article class="lineup-card control-card"><h3>Give it weight</h3><p>Use PHAT to set how much low-end enhancement you add to a kick, 808, or bass.</p></article>
           <article class="lineup-card control-card"><h3>Bring out harmonics</h3><p>Use Color and Focus to shape the character and choose where the enhancement sits.</p></article>
           <article class="lineup-card control-card"><h3>Check the result</h3><p>Center the deepest frequencies with Sub Lock, adjust Output, and use Delta to hear the signal being added or changed.</p></article>
-        </div>
-      </section>
-
-      <section class="band bassphat-listening" id="listening" aria-labelledby="listening-title">
-        <div class="section split">
-          <div><h2 id="listening-title">Check your 808 on a phone.</h2><p class="launch-detail">To check your 808 in your own mix, replay the same passage at matched loudness. Listen on a phone for whether the 808 is easier to follow.</p></div>
-          <div class="panel">
-            <h3>Try the phone check</h3>
-            <p>Start with a short loop. Compare bypassed and processed playback on the same speaker, then check the low end back in Logic.</p>
-            <a class="editor-detail-link" href="blog/bassphat-low-end-translates.html">Read the low-end listening guide</a>
-          </div>
         </div>
       </section>
 
