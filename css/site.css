@@ -2998,6 +2998,11 @@ body, .launch-page {
   box-shadow: 0 8px 32px #0009;
 }
 
+[data-measurement-panel] {
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+}
+
 .marketing-panel h2 {
   margin: 0;
   font-size: 1.125rem;
@@ -3006,6 +3011,30 @@ body, .launch-page {
 .marketing-panel p {
   margin: 8px 0 14px;
   line-height: 1.5;
+}
+
+.measurement-form {
+  display: grid;
+  gap: 8px;
+}
+
+.measurement-form label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+}
+
+.measurement-form input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #ffbc93;
+}
+
+.measurement-form .marketing-actions > button {
+  flex: 1 1 auto;
+  min-height: 44px;
 }
 
 .marketing-actions {

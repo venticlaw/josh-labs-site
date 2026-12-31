@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.facebook.com https://connect.facebook.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,10 +19,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261231-hero">
+    <link rel="stylesheet" href="css/site.css?v=20261231-measurement">
     <link rel="stylesheet" href="css/bassphat-demos.css">
     <script src="js/bassphat-demos.js" defer></script>
-    <script src="js/meta-pixel.js" defer></script>
+    <script src="js/site-measurement.js" defer></script>
   </head>
   <body class="launch-page bassphat-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -47,7 +47,7 @@
             <h1>Where’d the <span>bass go?</span></h1>
             <p class="lede">Sounds great in the studio, then disappears on your phone? BassPhat helps your bass and 808s cut through on small speakers.</p>
             <div class="hero-actions launch-actions">
-              <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+              <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full" data-bassphat-buy="hero">Buy BassPhat · $59</a>
               <a class="button secondary" href="#listening">Hear the BassPhat demos</a>
             </div>
             <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
@@ -65,7 +65,7 @@
           <div class="section-head"><h2 id="listening-title">Hear what changes at the same loudness.</h2></div>
           <p class="launch-detail">Play either clip and listen as the same passage switches from A to B. Try it through your phone speaker.</p>
           <div class="bassphat-demo-grid">
-            <article class="lineup-card bassphat-demo" aria-labelledby="demo-title-808">
+            <article class="lineup-card bassphat-demo" data-demo="808" aria-labelledby="demo-title-808">
               <div>
                 <h3 id="demo-title-808">Hear the 808 note, not just the sub</h3>
                 <p>Listen for the pitch of the 808 in B. There’s more energy in the range above the sub, with the deepest bass about the same. Use BassPhat’s Color and Focus controls to shape where your 808 comes through.</p>
@@ -82,11 +82,11 @@
                 </details>
               </div>
               <div class="bassphat-demo-buy">
-                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full" data-bassphat-buy="808">Buy BassPhat · $59</a>
                 <p>Logic Pro on macOS · One-time purchase</p>
               </div>
             </article>
-            <article class="lineup-card bassphat-demo" aria-labelledby="demo-title-guitar">
+            <article class="lineup-card bassphat-demo" data-demo="bass_guitar" aria-labelledby="demo-title-guitar">
               <div>
                 <h3 id="demo-title-guitar">Give bass guitar a deeper sound</h3>
                 <p>Listen for more weight under the note and a softer edge in B. If your bass guitar already has plenty of bite, BassPhat gives you a way to shape the weight and character in one insert.</p>
@@ -103,7 +103,7 @@
                 </details>
               </div>
               <div class="bassphat-demo-buy">
-                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+                <a class="button primary" href="https://techsmith175.gumroad.com/l/bassphat-full" data-bassphat-buy="bass_guitar">Buy BassPhat · $59</a>
                 <p>Logic Pro on macOS · One-time purchase</p>
               </div>
             </article>
@@ -146,15 +146,19 @@
       <span>&copy; 2026 Fix Your Sound. All rights reserved.</span>
       <span class="rights-note">Software, plugin interfaces, copy, logos, and brand assets are protected by copyright and other applicable rights. Unauthorized copying, resale, redistribution, or modification is prohibited except where permitted by law.</span>
       <span><a href="support.html">Support</a></span>
-      <button class="marketing-settings" type="button" data-marketing-settings hidden>Cookie settings</button>
+      <button class="marketing-settings" type="button" data-measurement-settings hidden>Cookie settings</button>
     </footer>
-    <section class="marketing-panel" aria-labelledby="marketing-title" data-marketing-panel hidden>
-      <h2 id="marketing-title">Marketing cookies</h2>
-      <p>Allow Meta to measure visits for advertising. You can change your choice in Cookie settings.</p>
-      <div class="marketing-actions">
-        <button class="button secondary" type="button" data-marketing-decline>Decline</button>
-        <button class="button secondary" type="button" data-marketing-accept>Allow</button>
-      </div>
+    <section class="marketing-panel" aria-labelledby="measurement-title" data-measurement-panel hidden>
+      <h2 id="measurement-title">Cookie settings</h2>
+      <p>Choose what we may measure. Change your choices any time in Cookie settings.</p>
+      <form class="measurement-form" autocomplete="off">
+        <label><input type="checkbox" name="analytics"> Allow website analytics (Google)</label>
+        <label><input type="checkbox" name="marketing"> Allow advertising measurement (Meta)</label>
+        <div class="marketing-actions">
+          <button class="button secondary" type="button" data-measurement-decline>Decline both</button>
+          <button class="button primary" type="submit">Save choices</button>
+        </div>
+      </form>
     </section>
     <script src="js/site.js?v=20261214-launch"></script>
   </body>
