@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-Mye9iceHqsbV20hu7QcX0gR9uN+OEnqLr37ub0FnC1s=' https://www.googletagmanager.com; style-src 'self'; img-src 'self' https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <title>BassPhat Buy button QA | Fix Your Sound</title>
+    <link rel="stylesheet" href="../css/site.css?v=20261228-marketing">
+  </head>
+  <body class="launch-page bassphat-page">
+    <main class="section">
+      <h1>BassPhat Buy button QA</h1>
+      <p id="inactive">Open the designated test URL to run this check.</p>
+      <section id="test" hidden aria-label="Buy button test">
+        <p>The Buy button opens the live $59 Gumroad listing. No purchase is needed.</p>
+        <p>Analytics opt-in applies only to this test tab. Allowing it sends GA4 debug traffic.</p>
+        <div class="hero-actions">
+          <button class="button secondary" id="decline" type="button">Decline analytics</button>
+          <button class="button secondary" id="accept" type="button">Allow analytics</button>
+        </div>
+        <p id="status" role="status"></p>
+        <a class="button primary" id="buy" href="https://techsmith175.gumroad.com/l/bassphat-full">Buy BassPhat · $59</a>
+      </section>
+    </main>
+    <script>
+      (() => {
+        if (new URLSearchParams(location.search).get('qa') !== 'buy-handoff') return;
+
+        const preferenceKey = 'fys-bassphat-buy-qa-analytics';
+        const measurementId = 'G-DW6E1P5ZBN';
+        const status = document.getElementById('status');
+        document.getElementById('inactive').hidden = true;
+        document.getElementById('test').hidden = false;
+
+        let allowed = false;
+        try {
+          allowed = sessionStorage.getItem(preferenceKey) === 'allow';
+        } catch {
+          // An unavailable preference store defaults to Analytics off.
+        }
+
+        function savePreference(value) {
+          try {
+            sessionStorage.setItem(preferenceKey, value);
+          } catch {
+            status.textContent = 'This browser cannot save the test choice.';
+            return;
+          }
+          location.reload();
+        }
+
+        document.getElementById('accept').addEventListener('click', () => savePreference('allow'));
+        document.getElementById('decline').addEventListener('click', () => savePreference('decline'));
+        status.textContent = allowed ? 'Analytics is on for this test.' : 'Analytics is off.';
+
+        if (!allowed) return;
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { window.dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+          analytics_storage: 'granted',
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied'
+        });
+        gtag('js', new Date());
+
+        const tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXH55CMR';
+        document.head.append(tag);
+
+        document.getElementById('buy').addEventListener('click', event => {
+          const destination = new URL(event.currentTarget.href);
+          const details = {
+            send_to: measurementId,
+            debug_mode: true,
+            link_domain: destination.hostname,
+            item_id: 'bassphat'
+          };
+          if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+            gtag('event', 'fys_checkout_handoff_qa', details);
+            return;
+          }
+
+          event.preventDefault();
+          let navigated = false;
+          function navigate() {
+            if (navigated) return;
+            navigated = true;
+            location.assign(destination.href);
+          }
+
+          window.setTimeout(navigate, 350);
+          gtag('event', 'fys_checkout_handoff_qa', {
+            ...details,
+            event_callback: navigate,
+            event_timeout: 350
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
