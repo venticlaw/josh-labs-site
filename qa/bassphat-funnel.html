@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+YTKhes8o788RDbH7qsYs8d1wJWtLB2K2gffj7lIR/A=' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-gMKVvfbKW9Oh40xhLsDfl4MUS8knbsipc6pe8ZlOdWo=' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>BassPhat demo and checkout QA | Fix Your Sound</title>
   <link rel="stylesheet" href="../css/site.css?v=20261231-hero">
   <link rel="stylesheet" href="../css/bassphat-demos.css">
@@ -113,9 +113,10 @@
     ad_personalization: 'denied'
   });
   gtag('js', new Date());
+  gtag('config', measurementId, { debug_mode: true, send_page_view: false });
   const tag = document.createElement('script');
   tag.async = true;
-  tag.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXH55CMR';
+  tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
   document.head.append(tag);
 
   const seen = new Set();
