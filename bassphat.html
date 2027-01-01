@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-FiAOabaAAVaCgwk6jj/ai4DG0mPFgcFMOoVpHdsSZo8=' https://connect.facebook.net https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src https://www.youtube-nocookie.com; frame-ancestors 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,6 +23,17 @@
     <link rel="stylesheet" href="css/bassphat-demos.css">
     <script src="js/bassphat-demos.js" defer></script>
     <script src="js/site-measurement.js" defer></script>
+    <style>
+      .bassphat-video-player {
+        display: block;
+        width: 100%;
+        min-height: 200px;
+        aspect-ratio: 16 / 9;
+        border: 0;
+        border-radius: 12px;
+      }
+      [data-bassphat-video][hidden] { display: none; }
+    </style>
   </head>
   <body class="launch-page bassphat-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -57,6 +68,18 @@
             <img src="assets/plugins/bassphat-full-editor-a3d5782.png" alt="BassPhat editor with PHAT, Sub Lock and a Character panel with Voicing, Auto-Gain and Mix" width="960" height="664" fetchpriority="high">
             <figcaption><a class="editor-detail-link" href="assets/plugins/bassphat-full-editor-a3d5782.png">View the full-size BassPhat interface</a></figcaption>
           </figure>
+        </div>
+      </section>
+
+      <section class="section lineup-section" id="video" aria-labelledby="bassphat-video-title">
+        <div class="lineup-card">
+          <div class="section-head"><h2 id="bassphat-video-title">Why your bass disappears on phone speakers</h2></div>
+          <p class="launch-detail">Watch Joshua explain why bass goes missing on small speakers and show how to check your mix with Logic Pro’s Overdrive and BassPhat.</p>
+          <div class="launch-links">
+            <button class="button primary" type="button" data-bassphat-video hidden>Play the walkthrough · 2:13</button>
+            <a class="button secondary" href="https://www.youtube.com/watch?v=GxJimCKc-oc">Watch on YouTube</a>
+            <a class="editor-detail-link" href="blog/bassphat-low-end-translates.html">Read the step-by-step guide</a>
+          </div>
         </div>
       </section>
 
@@ -161,5 +184,23 @@
       </form>
     </section>
     <script src="js/site.js?v=20261214-launch"></script>
+    <script>(() => {
+  const trigger = document.querySelector('[data-bassphat-video]');
+  if (!trigger) return;
+
+  trigger.hidden = false;
+  trigger.addEventListener('click', () => {
+    const player = document.createElement('iframe');
+    player.title = 'Why Your Bass Disappears on Phone Speakers';
+    player.src = 'https://www.youtube-nocookie.com/embed/GxJimCKc-oc?autoplay=1&playsinline=1';
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.className = 'bassphat-video-player';
+    trigger.replaceWith(player);
+    player.focus();
+  }, { once: true });
+})();
+</script>
   </body>
 </html>
