@@ -32,6 +32,83 @@
         border: 0;
         border-radius: 12px;
       }
+      .bassphat-page .launch-layout {
+        gap: clamp(20px, 4vw, 56px);
+      }
+      .bassphat-hero-video {
+        width: min(690px, 100%);
+        min-width: 0;
+        margin: 0 auto;
+      }
+      .bassphat-video-cover {
+        position: relative;
+        display: block;
+        width: 100%;
+        padding: 0;
+        overflow: hidden;
+        cursor: pointer;
+        border: 1px solid #795645;
+        border-radius: 12px;
+        background: #181210;
+      }
+      .bassphat-video-cover img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .bassphat-video-play {
+        position: absolute;
+        right: 14px;
+        bottom: 14px;
+        display: grid;
+        width: 54px;
+        height: 44px;
+        place-items: center;
+        background: #fff6ee;
+        border-radius: 12px;
+      }
+      .bassphat-video-play::before {
+        content: "";
+        margin-left: 4px;
+        border-top: 9px solid transparent;
+        border-bottom: 9px solid transparent;
+        border-left: 15px solid #211714;
+      }
+      .bassphat-video-cover:hover .bassphat-video-play {
+        background: #ffbc93;
+      }
+      .bassphat-hero-video figcaption {
+        display: grid;
+        gap: 4px;
+        margin-top: 12px;
+      }
+      .bassphat-hero-video figcaption span {
+        color: var(--muted);
+        font-size: 0.875rem;
+      }
+      .bassphat-video-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 16px;
+        font-size: 0.875rem;
+      }
+      #workflow .editor-preview {
+        margin-top: 24px;
+      }
+      @media (min-width: 960px) {
+        .bassphat-page .launch-layout {
+          grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+          text-align: left;
+        }
+        .bassphat-page .launch-copy .lede {
+          margin-inline: 0;
+        }
+        .bassphat-page .launch-actions,
+        .bassphat-video-links {
+          justify-content: flex-start;
+        }
+      }
       [data-bassphat-video][hidden] { display: none; }
     </style>
   </head>
@@ -64,9 +141,19 @@
             <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
             <p class="launch-availability">Buy once. Own your version forever.</p>
           </div>
-          <figure class="editor-preview">
-            <img src="assets/plugins/bassphat-full-editor-a3d5782.png" alt="BassPhat editor with PHAT, Sub Lock and a Character panel with Voicing, Auto-Gain and Mix" width="960" height="664" fetchpriority="high">
-            <figcaption><a class="editor-detail-link" href="assets/plugins/bassphat-full-editor-a3d5782.png">View the full-size BassPhat interface</a></figcaption>
+          <figure class="bassphat-hero-video" id="video">
+            <button class="bassphat-video-cover" type="button" data-bassphat-video hidden aria-label="Play Why Your Bass Disappears on Phone Speakers, 2 minutes 13 seconds">
+              <img src="assets/demos/bassphat/bassphat-youtube-walkthrough.webp" alt="" width="1280" height="720" fetchpriority="high">
+              <span class="bassphat-video-play" aria-hidden="true"></span>
+            </button>
+            <figcaption>
+              <strong>Why your bass disappears on phone speakers</strong>
+              <span>YouTube walkthrough · 2:13</span>
+              <div class="bassphat-video-links">
+                <a class="editor-detail-link" href="https://www.youtube.com/watch?v=GxJimCKc-oc">Watch on YouTube</a>
+                <a class="editor-detail-link" href="blog/bassphat-low-end-translates.html">Read the step-by-step guide</a>
+              </div>
+            </figcaption>
           </figure>
         </div>
       </section>
@@ -78,18 +165,6 @@
           <p class="launch-detail">We’re testing the Mac VST3. Sign up for one email when it’s available.</p>
           <div class="launch-links">
             <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdLpmOHFTI-9J4J42ciH91HWw0G9IBB2eLMRl9SemSTGaHllw/viewform">Notify me about Ableton</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section lineup-section" id="video" aria-labelledby="bassphat-video-title">
-        <div class="lineup-card">
-          <div class="section-head"><h2 id="bassphat-video-title">Why your bass disappears on phone speakers</h2></div>
-          <p class="launch-detail">Watch Joshua explain why bass goes missing on small speakers and show how to check your mix with Logic Pro’s Overdrive and BassPhat.</p>
-          <div class="launch-links">
-            <button class="button primary" type="button" data-bassphat-video hidden>Play the walkthrough · 2:13</button>
-            <a class="button secondary" href="https://www.youtube.com/watch?v=GxJimCKc-oc">Watch on YouTube</a>
-            <a class="editor-detail-link" href="blog/bassphat-low-end-translates.html">Read the step-by-step guide</a>
           </div>
         </div>
       </section>
@@ -154,6 +229,10 @@
           <article class="lineup-card control-card"><h3>Bring out harmonics</h3><p>Use Color and Focus to shape the character and choose where the enhancement sits.</p></article>
           <article class="lineup-card control-card"><h3>Check the result</h3><p>Center the deepest frequencies with Sub Lock, adjust Output, and use Delta to hear the signal being added or changed.</p></article>
         </div>
+        <figure class="editor-preview">
+          <img src="assets/plugins/bassphat-full-editor-a3d5782.png" alt="BassPhat editor with PHAT, Sub Lock and a Character panel with Voicing, Auto-Gain and Mix" width="960" height="664" loading="lazy">
+          <figcaption><a class="editor-detail-link" href="assets/plugins/bassphat-full-editor-a3d5782.png">View the full-size BassPhat interface</a></figcaption>
+        </figure>
       </section>
 
       <section class="section lineup-section" id="offer" aria-labelledby="offer-title">
