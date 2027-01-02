@@ -112,8 +112,9 @@
       }
       [data-bassphat-video][hidden] { display: none; }
     </style>
+    <link rel="stylesheet" href="css/studio-catalog.css?v=20270101-studio-catalog">
   </head>
-  <body class="launch-page bassphat-page layout-a layout-product">
+  <body class="launch-page bassphat-page layout-a layout-product studio-catalog sc-product">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -130,6 +131,7 @@
     </header>
     <main id="main-content" tabindex="-1">
       <section class="launch-hero bassphat-launch">
+        <div class="sc-deco sc-backdrop" aria-hidden="true"></div>
         <div class="section launch-layout">
           <div class="launch-copy">
             <p class="eyebrow">BassPhat</p>
@@ -227,11 +229,12 @@
         <div class="section-head"><h2 id="workflow-title">Shape the 808 in one insert.</h2></div>
         <p class="launch-detail">A saturation stage can add harmonics. BassPhat puts that decision alongside dedicated weight, focus, and sub centering controls, with output trim and Delta for checking what changed.</p>
         <div class="lineup-grid">
-          <article class="lineup-card control-card"><h3>Give it weight</h3><p>Use PHAT to set how much low-end enhancement you add to a kick, 808, or bass.</p></article>
-          <article class="lineup-card control-card"><h3>Bring out harmonics</h3><p>Use Color and Focus to shape the character and choose where the enhancement sits.</p></article>
-          <article class="lineup-card control-card"><h3>Check the result</h3><p>Center the deepest frequencies with Sub Lock, adjust Output, and use Delta to hear the signal being added or changed.</p></article>
+          <article class="lineup-card control-card"><span class="sc-crop sc-crop-phat" aria-hidden="true"></span><h3>Give it weight</h3><p>Use PHAT to set how much low-end enhancement you add to a kick, 808, or bass.</p></article>
+          <article class="lineup-card control-card"><span class="sc-crop sc-crop-color" aria-hidden="true"></span><h3>Bring out harmonics</h3><p>Use Color and Focus to shape the character and choose where the enhancement sits.</p></article>
+          <article class="lineup-card control-card"><span class="sc-crop sc-crop-sub" aria-hidden="true"></span><h3>Check the result</h3><p>Center the deepest frequencies with Sub Lock, adjust Output, and use Delta to hear the signal being added or changed.</p></article>
         </div>
-        <figure class="editor-preview">
+        <figure class="editor-preview sc-stage-figure">
+          <div class="sc-deco sc-figure-art" aria-hidden="true"></div>
           <img src="assets/plugins/bassphat-full-editor-a3d5782.png" alt="BassPhat editor with PHAT, Sub Lock and a Character panel with Voicing, Auto-Gain and Mix" width="960" height="664" loading="lazy">
           <figcaption><a class="editor-detail-link" href="assets/plugins/bassphat-full-editor-a3d5782.png">View the full-size BassPhat interface</a></figcaption>
         </figure>
@@ -243,7 +246,7 @@
             <h2 id="offer-title">Buy once. Own your version forever.</h2>
             <p>Updates within your major version are included. Future major upgrades are optional, and existing owners get preferred pricing.</p>
           </div>
-          <div><p class="bassphat-price">$59</p><p>One-time purchase</p><p>Logic Pro on macOS · Audio Unit</p></div>
+          <div class="sc-price-box"><img class="sc-offer-plaque" src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy"><p class="bassphat-price">$59</p><p>One-time purchase</p><p>Logic Pro on macOS · Audio Unit</p></div>
         </div>
       </section>
 

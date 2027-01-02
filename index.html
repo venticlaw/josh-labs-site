@@ -19,9 +19,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/site.css?v=20270101-faq">
     <link rel="stylesheet" href="css/layout-a.css?v=20270101-layout-a2">
+    <link rel="stylesheet" href="css/studio-catalog.css?v=20270101-studio-catalog">
     <script src="js/site-measurement.js" defer></script>
   </head>
-  <body class="launch-page layout-a layout-home">
+  <body class="launch-page layout-a layout-home studio-catalog sc-home">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -39,6 +40,7 @@
 
     <main id="main-content" tabindex="-1">
       <section class="launch-hero home-launch">
+        <div class="sc-deco sc-backdrop" aria-hidden="true"></div>
         <div class="section launch-layout">
           <div class="launch-copy">
             <h1>Make your bass cut through <span>on phone speakers.</span></h1>
@@ -55,26 +57,63 @@
         </div>
       </section>
 
+      <section class="sc-feature" aria-labelledby="walkthrough-title">
+        <div class="sc-deco" aria-hidden="true"></div>
+        <div class="section">
+          <figure class="sc-video-stage">
+            <a class="sc-thumb" href="https://www.youtube.com/watch?v=GxJimCKc-oc" tabindex="-1" aria-hidden="true">
+              <img src="assets/demos/bassphat/bassphat-youtube-walkthrough.webp" alt="" width="1280" height="720" loading="lazy">
+              <span class="sc-chip">YouTube · 2:13</span>
+            </a>
+            <figcaption>
+              <p class="sc-video-label">Latest walkthrough</p>
+              <h2 class="sc-video-title" id="walkthrough-title">Why your bass disappears on phone speakers</h2>
+              <p class="sc-video-meta">YouTube walkthrough · 2:13</p>
+              <div class="sc-video-actions">
+                <a class="sc-watch" href="https://www.youtube.com/watch?v=GxJimCKc-oc">Watch on YouTube<span class="visually-hidden">: Why Your Bass Disappears on Phone Speakers</span></a>
+                <a class="button primary" href="bassphat.html">Explore BassPhat</a>
+              </div>
+            </figcaption>
+          </figure>
+          <div class="sc-founder-copy">
+            <p class="eyebrow">Founder story</p>
+            <h2>Built by a music maker and engineer.</h2>
+            <p class="sc-byline">
+              <img class="sc-portrait" src="assets/founder/josh-walker-profile.png" alt="Josh Walker, founder of Fix Your Sound" loading="lazy">
+              <span><strong>Josh Walker</strong><span>Founder, Fix Your Sound</span></span>
+            </p>
+            <p>Josh Walker built Fix Your Sound from both sides of the problem: 20+ years around music, Full Sail training, real placements, a producer contest win, and 10+ years engineering technical systems.</p>
+            <p>The mission is simple: make plugins that help producers hear better decisions faster.</p>
+            <ul class="founder-accolades" aria-label="Founder music credentials">
+              <li>International music placement</li>
+              <li>NCAA placement</li>
+              <li>Producer contest winner</li>
+            </ul>
+            <div class="hero-actions"><a class="button secondary" href="founder.html">Meet the Founder</a></div>
+          </div>
+        </div>
+      </section>
+
       <section class="section lineup-section" id="products" aria-labelledby="products-title">
         <div class="section-head">
           <h2 id="products-title">The plug-ins</h2>
         </div>
         <div class="lineup-grid">
           <article class="lineup-card">
-            <div class="lineup-tile"><img class="lineup-mark" src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy"></div>
+            <div class="lineup-tile sc-stage"><img class="sc-stage-shot" src="assets/plugins/bassphat-full-editor-a3d5782.png" alt="" width="960" height="664" loading="lazy"><img class="lineup-mark" src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy"></div>
             <h3>BassPhat</h3>
             <p>Keep your bass, kicks and 808s clear on small speakers.</p>
             <p><a class="editor-detail-link" href="bassphat.html#ableton">Ableton Live for Mac · January 8 target</a></p>
             <a class="button secondary" href="bassphat.html">Explore BassPhat</a>
           </article>
           <article class="lineup-card">
-            <div class="lineup-tile"><img class="lineup-mark lineup-mark-light" src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy"></div>
+            <div class="lineup-tile sc-stage sc-stage-ymt"><img class="lineup-mark lineup-mark-light" src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy"></div>
             <h3>Your Mix Trash</h3>
             <p>Find mix problems and see when they happen with timestamped feedback.</p>
             <a class="button secondary" href="your-mix-trash.html">Explore Your Mix Trash</a>
           </article>
           <article class="lineup-card">
-            <div class="lineup-tile lineup-tile-pair" aria-hidden="true">
+            <div class="lineup-tile lineup-tile-pair sc-stage sc-stage-pair" aria-hidden="true">
               <img class="lineup-mark" src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy">
               <img class="lineup-mark lineup-mark-light" src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy">
             </div>
@@ -86,6 +125,7 @@
       </section>
 
       <section class="band studio-band">
+        <div class="sc-deco sc-band-art" aria-hidden="true"></div>
         <div class="section split studio-split">
           <div>
             <p class="eyebrow">Built for the session</p>
@@ -138,43 +178,26 @@
         </div>
         <div class="blog-grid three">
           <a class="blog-card" href="blog/bassphat-low-end-translates.html">
+            <span class="sc-cover"><img src="assets/field-notes/808-phone-speakers.webp" alt="" width="840" height="450" loading="lazy" decoding="async"></span>
             <span class="tag">808s</span>
             <h3>How to Mix 808s in Logic Pro for Phone Speakers</h3>
             <p>Compare two level-matched Logic exports on the same phone.</p>
             <span class="card-link">Read note</span>
           </a>
           <a class="blog-card" href="blog/mix-score-should-tell-you-what-to-fix.html">
+            <span class="sc-cover"><img src="assets/field-notes/mix-score-categories.svg" alt="" width="840" height="450" loading="lazy" decoding="async"></span>
             <span class="tag">Your Mix Trash</span>
             <h3>A mix score should tell you what to fix</h3>
             <p>A number is only useful when it points to a real decision inside the session.</p>
             <span class="card-link">Read note</span>
           </a>
           <a class="blog-card" href="blog/mud-harshness-low-end-map.html">
+            <span class="sc-cover"><img src="assets/field-notes/mix-translation-map.svg" alt="" width="840" height="450" loading="lazy" decoding="async"></span>
             <span class="tag">Mix language</span>
             <h3>Mud, harshness, and low end: a producer's translation map</h3>
             <p>Plain-English names for the problems producers already feel before they know what to call them.</p>
             <span class="card-link">Read note</span>
           </a>
-        </div>
-      </section>
-
-      <section class="band founder-teaser">
-        <div class="section founder-home-card">
-          <div class="founder-home-photo">
-            <img src="assets/founder/josh-walker-profile.png" alt="Josh Walker, founder of Fix Your Sound">
-          </div>
-          <div class="founder-home-copy">
-            <p class="eyebrow">Founder story</p>
-            <h2>Built by a music maker and engineer.</h2>
-            <p>Josh Walker built Fix Your Sound from both sides of the problem: 20+ years around music, Full Sail training, real placements, a producer contest win, and 10+ years engineering technical systems.</p>
-            <p>The mission is simple: make plugins that help producers hear better decisions faster.</p>
-            <ul class="founder-accolades" aria-label="Founder music credentials">
-              <li>International music placement</li>
-              <li>NCAA placement</li>
-              <li>Producer contest winner</li>
-            </ul>
-            <div class="hero-actions"><a class="button secondary" href="founder.html">Meet the Founder</a></div>
-          </div>
         </div>
       </section>
     </main>

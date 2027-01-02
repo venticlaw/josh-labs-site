@@ -18,8 +18,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/site.css?v=20270101-faq">
+    <link rel="stylesheet" href="css/studio-catalog.css?v=20270101-studio-catalog">
   </head>
-  <body class="launch-page">
+  <body class="launch-page studio-catalog sc-downloads">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -36,78 +37,180 @@
     </header>
 
     <main id="main-content" tabindex="-1">
-      <section class="section access-layout" id="request-access" aria-labelledby="access-title">
-        <div class="launch-copy">
+      <section class="rc-hero" id="request-access" aria-labelledby="access-title">
+        <div class="section rc-hero-inner">
+          <p class="eyebrow">Downloads &amp; guides</p>
           <h1 id="access-title">Get your BassPhat download</h1>
           <p class="lede">Your installer comes with your Gumroad purchase. Start with your receipt.</p>
-          <ol class="install-steps receipt-steps">
+          <p class="rc-no-account">No Fix Your Sound account needed.</p>
+
+          <nav class="rc-products" aria-label="Jump to a product">
+            <ul>
+              <li>
+                <a class="rc-primary" href="#bassphat">
+                  <span class="rc-plaque"><img src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658"></span>
+                  <span class="rc-product-name">BassPhat</span>
+                  <span class="rc-status rc-status-live">Available on Gumroad</span>
+                </a>
+              </li>
+              <li>
+                <a href="#your-mix-trash">
+                  <span class="rc-plaque"><img src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254"></span>
+                  <span class="rc-product-name">Your Mix Trash Lite</span>
+                  <span class="rc-status">Beta by request</span>
+                </a>
+              </li>
+              <li>
+                <a href="#plugin-suite">
+                  <span class="rc-plaque rc-plaque-pair"><img src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658"><img src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254"></span>
+                  <span class="rc-product-name">Plugin Suite</span>
+                  <span class="rc-status">Not on sale yet</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+
+      <div class="rc-catalog">
+        <section class="section rc-group" id="bassphat" aria-labelledby="bassphat-title">
+          <header class="rc-group-head">
+            <span class="rc-plaque"><img src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658"></span>
+            <div>
+              <h2 id="bassphat-title">BassPhat</h2>
+              <p class="rc-meta"><span class="rc-status rc-status-live">Available on Gumroad</span> <a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
+            </div>
+          </header>
+
+          <ol class="rc-receipt" aria-label="Get your installer">
             <li><strong>Open your Gumroad receipt.</strong> Gumroad emails it to the address you used at checkout.</li>
             <li><strong>Select View content.</strong> This opens your BassPhat download on Gumroad.</li>
             <li><strong>Enter your checkout email if Gumroad asks.</strong> Use the same email you entered when you bought.</li>
           </ol>
-          <p class="no-account-note"><strong>There is no Fix Your Sound account.</strong> You do not need to sign up or log in here to download BassPhat.</p>
-          <div class="hero-actions launch-actions">
-            <a class="button primary" href="install-help.html">Install BassPhat in Logic Pro</a>
-            <a class="button secondary" href="#missing-receipt">I can’t find my receipt</a>
+
+          <div class="rc-table-wrap" id="upgrade-path">
+            <table class="rc-table">
+              <caption class="visually-hidden">BassPhat downloads and guides</caption>
+              <thead>
+                <tr><th scope="col">Resource</th><th scope="col">Type</th><th scope="col"><span class="visually-hidden">Link</span></th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">BassPhat installer package<span class="rc-note">From your Gumroad receipt, select View content.</span></th>
+                  <td><span class="rc-type rc-type-receipt">Purchase receipt</span></td>
+                  <td><a class="rc-action" href="#missing-receipt">Can’t find it?</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Installation guide</th>
+                  <td><span class="rc-type rc-type-pdf">PDF</span></td>
+                  <td><a class="rc-action" href="assets/guides/BassPhat-Installation-Guide.pdf" download>Download<span class="visually-hidden"> the BassPhat installation guide (PDF)</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Install in Logic Pro</th>
+                  <td><span class="rc-type rc-type-online">Online guide</span></td>
+                  <td><a class="rc-action" href="install-help.html">Open<span class="visually-hidden"> Install in Logic Pro</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Compatibility</th>
+                  <td><span class="rc-type rc-type-online">Online guide</span></td>
+                  <td><a class="rc-action" href="compatibility.html">Open<span class="visually-hidden"> compatibility</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Low-end listening guide</th>
+                  <td><span class="rc-type rc-type-online">Online guide</span></td>
+                  <td><a class="rc-action" href="blog/bassphat-low-end-translates.html">Read<span class="visually-hidden"> the low-end listening guide</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Product overview<span class="rc-note">$59 one-time purchase</span></th>
+                  <td><span class="rc-type rc-type-online">Online page</span></td>
+                  <td><a class="rc-action" href="bassphat.html">Explore BassPhat</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Support<span class="rc-note">Send your order email, plug-in name, and macOS and Logic Pro versions.</span></th>
+                  <td><span class="rc-type rc-type-help">Help</span></td>
+                  <td><a class="rc-action" href="support.html">Get support</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Purchase help</th>
+                  <td><span class="rc-type rc-type-help">Help</span></td>
+                  <td><a class="rc-action" href="refunds.html">Open<span class="visually-hidden"> purchase help</span></a></td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-          <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
-        </div>
-        <aside class="access-status" aria-labelledby="availability-title">
-          <h2 id="availability-title">Availability</h2>
-          <dl>
-            <div><dt>BassPhat</dt><dd>Available on Gumroad</dd></div>
-            <div><dt>Your Mix Trash Lite</dt><dd>Beta by request</dd></div>
-            <div><dt>Plugin Suite</dt><dd>Not on sale yet</dd></div>
-            <div><dt>Supported release</dt><dd>Logic Pro on macOS only</dd></div>
-          </dl>
-        </aside>
-      </section>
 
-      <section class="section lineup-section" id="missing-receipt" aria-labelledby="missing-receipt-title">
-        <div class="section-head"><h2 id="missing-receipt-title">Can’t find your receipt?</h2></div>
-        <p class="launch-detail">Search your inbox and junk folder for a message from Gumroad, and check any other email address you may have used at checkout. Gumroad’s help articles cover both cases.</p>
-        <div class="launch-links">
-          <a class="button secondary" href="https://gumroad.com/help/article/199-how-do-i-access-my-purchase" target="_blank" rel="noopener">How to access your purchase<span class="visually-hidden"> (Gumroad help, opens in new tab)</span></a>
-          <a class="button secondary" href="https://gumroad.com/help/article/212-i-never-received-a-receipt" target="_blank" rel="noopener">I never received a receipt<span class="visually-hidden"> (Gumroad help, opens in new tab)</span></a>
-          <a class="button secondary" href="support.html">Still stuck? Contact support</a>
-        </div>
-      </section>
+          <p class="rc-target">
+            <span class="rc-status rc-status-target">Target launch · <time datetime="2027-01-08">Friday, January 8, 2027</time></span>
+            <span>BassPhat is coming to Ableton Live. We’re testing the Mac VST3, and it is not available yet. <a href="bassphat.html#ableton">Ableton details</a></span>
+          </p>
 
-      <section class="section lineup-section download-secondary" id="gumroad-library" aria-labelledby="library-title">
-        <div class="section-head"><h2 id="library-title">Optional: Gumroad Library</h2></div>
-        <p class="launch-detail">If you already use a Gumroad account, your purchase may also appear in your Gumroad Library. That is a Gumroad account, not a Fix Your Sound account, and it is not required.</p>
-        <div class="launch-links">
-          <a class="button secondary" href="https://gumroad.com/library">Open Gumroad library</a>
-        </div>
-      </section>
+          <details class="rc-trouble" id="missing-receipt">
+            <summary>Can’t find your receipt?</summary>
+            <p>Search your inbox and junk folder for a message from Gumroad, and check any other email address you may have used at checkout. Gumroad’s help articles cover both cases.</p>
+            <ul>
+              <li><a href="https://gumroad.com/help/article/199-how-do-i-access-my-purchase" target="_blank" rel="noopener">How to access your purchase<span class="visually-hidden"> (Gumroad help, opens in new tab)</span></a></li>
+              <li><a href="https://gumroad.com/help/article/212-i-never-received-a-receipt" target="_blank" rel="noopener">I never received a receipt<span class="visually-hidden"> (Gumroad help, opens in new tab)</span></a></li>
+              <li><a href="support.html">Still stuck? Contact support</a></li>
+            </ul>
+            <p class="rc-fineprint" id="gumroad-library">Optional: if you already use a Gumroad account, your purchase may also appear in your <a href="https://gumroad.com/library">Gumroad Library</a>. That is a Gumroad account, not a Fix Your Sound account, and it is not required.</p>
+          </details>
+        </section>
 
-      <section class="section lineup-section" id="upgrade-path" aria-labelledby="next-title">
-        <div class="section-head"><h2 id="next-title">Installation &amp; Support</h2></div>
-        <p class="launch-detail">Downloaded but not sure what comes next? Install help walks through Logic Pro. For order or install problems, send support your order email, plug-in name, and macOS and Logic Pro versions.</p>
-        <div class="launch-links">
-          <a class="button secondary" href="install-help.html">Install in Logic Pro</a>
-          <a class="button secondary" href="assets/guides/BassPhat-Installation-Guide.pdf" download>Download the installation guide (PDF)</a>
-          <a class="button secondary" href="support.html">Get support</a>
-          <a class="button secondary" href="refunds.html">Purchase help</a>
-        </div>
-      </section>
+        <section class="section rc-group rc-group-quiet" id="your-mix-trash" aria-labelledby="ymt-title">
+          <header class="rc-group-head">
+            <span class="rc-plaque"><img src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy"></span>
+            <div>
+              <h2 id="ymt-title">Your Mix Trash Lite</h2>
+              <p class="rc-meta"><span class="rc-status">Beta by request</span> No public download.</p>
+            </div>
+          </header>
+          <div class="rc-table-wrap" id="lite-downloads">
+            <table class="rc-table">
+              <caption class="visually-hidden">Your Mix Trash Lite resources</caption>
+              <thead>
+                <tr><th scope="col">Resource</th><th scope="col">Type</th><th scope="col"><span class="visually-hidden">Link</span></th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Beta access<span class="rc-note">Apply to try the mix feedback plug-in in Logic Pro.</span></th>
+                  <td><span class="rc-type rc-type-request">Request</span></td>
+                  <td><a class="rc-action" href="beta.html">Your Mix Trash beta</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Product overview</th>
+                  <td><span class="rc-type rc-type-online">Online page</span></td>
+                  <td><a class="rc-action" href="your-mix-trash.html">Open<span class="visually-hidden"> Your Mix Trash</span></a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
 
-      <section class="section lineup-section" id="lite-downloads" aria-labelledby="lite-title">
-        <div class="section-head"><h2 id="lite-title">Other plug-ins</h2></div>
-        <p class="launch-detail">These are separate from the BassPhat receipt steps above. Your Mix Trash Lite is beta access by request, and Plugin Suite is not on sale yet.</p>
-        <div class="lineup-grid lite-grid">
-          <article class="lineup-card">
-            <h3>BassPhat</h3>
-            <p>$59 one-time purchase</p>
-            <a class="button secondary" href="bassphat.html">Explore BassPhat</a>
-          </article>
-          <article class="lineup-card">
-            <h3>Your Mix Trash Lite</h3>
-            <p>Apply to try the mix feedback plug-in in Logic Pro.</p>
-            <a class="button secondary" href="beta.html">Your Mix Trash beta</a>
-          </article>
-        </div>
-      </section>
+        <section class="section rc-group rc-group-quiet" id="plugin-suite" aria-labelledby="suite-title">
+          <header class="rc-group-head">
+            <span class="rc-plaque rc-plaque-pair"><img src="assets/plugins/bass-phat-official-plaque.png" alt="" width="1040" height="658" loading="lazy"><img src="assets/plugins/your-mix-trash-official-mark.png" alt="" width="1254" height="1254" loading="lazy"></span>
+            <div>
+              <h2 id="suite-title">Plugin Suite</h2>
+              <p class="rc-meta"><span class="rc-status">Not on sale yet</span> No download.</p>
+            </div>
+          </header>
+          <div class="rc-table-wrap">
+            <table class="rc-table">
+              <caption class="visually-hidden">Plugin Suite resources</caption>
+              <thead>
+                <tr><th scope="col">Resource</th><th scope="col">Type</th><th scope="col"><span class="visually-hidden">Link</span></th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Suite overview</th>
+                  <td><span class="rc-type rc-type-online">Online page</span></td>
+                  <td><a class="rc-action" href="plugin-suite.html">Open<span class="visually-hidden"> Plugin Suite</span></a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
     </main>
 
     <footer class="site-footer">

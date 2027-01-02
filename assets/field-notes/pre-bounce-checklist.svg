@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="t d">
+<title id="t">Before the bounce</title>
+<desc id="d">A handwritten pre-bounce checklist with seven unchecked questions about the vocal, 808, kick, drums, low-mids, stereo width, and headroom.</desc>
+<style>
+.s{fill:none;stroke:#2a211c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.g{fill:none;stroke:#2a211c;stroke-width:1.3;stroke-linecap:round;opacity:.45}
+.r{fill:none;stroke:#9b3a26;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rule{fill:none;stroke:#d6c5b2;stroke-width:1.6}
+text{font-family:'Chalkboard SE','Marker Felt','Bradley Hand','Segoe Print','Comic Sans MS',cursive;text-anchor:middle;fill:#2a211c}
+.l{text-anchor:start}.rust{fill:#9b3a26}.foot{fill:#5c4f47}
+</style>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#d8c7b3"/></pattern>
+<path id="bx" vector-effect="non-scaling-stroke" d="M-.03 .02 Q.48 -.04 1.04 .01 M1.02 -.05 Q.98 .52 1.01 1.05 M1.04 .98 Q.52 1.04 -.03 .97 M.01 1.05 Q.03 .47 -.01 -.06"/>
+<path id="bxg" vector-effect="non-scaling-stroke" d="M.03 .08 Q.52 .05 1.06 .07 M1.06 .03 Q1.03 .48 1.07 1.08 M1.05 1.07 Q.47 1.1 .03 1.05 M.06 1.08 Q.07 .52 .05 .04"/>
+</defs>
+<rect width="840" height="450" fill="#f7eee2"/><rect width="840" height="450" fill="url(#dots)"/>
+<text x="420" y="64" font-size="36">Before the bounce</text>
+<path class="r" d="M252 81 Q280 77 308 80 T364 80 T420 81 T476 79 T532 80 T588 82"/>
+
+<g transform="translate(44 119) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="82" y="140" font-size="20" class="l">Vocal hurt on the loud hook?</text>
+<g transform="translate(44 173) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="82" y="194" font-size="20" class="l">808 big, or only loud?</text>
+<g transform="translate(44 227) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="82" y="248" font-size="20" class="l">Kick still punching?</text>
+<g transform="translate(44 281) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="82" y="302" font-size="20" class="l">Drums exciting or brittle?</text>
+
+<g transform="translate(452 119) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="490" y="140" font-size="20" class="l">Low-mids cloudy?</text>
+<g transform="translate(452 173) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="490" y="194" font-size="20" class="l">Width hiding key parts?</text>
+<g transform="translate(452 227) scale(24 24)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="490" y="248" font-size="20" class="l">Enough headroom?</text>
+<path class="r" d="M458 298 Q520 294 586 298 M575 291 L586 298 L575 305"/>
+<text x="600" y="305" font-size="20" class="l rust">bounce</text>
+
+<text x="420" y="362" font-size="24" class="rust">Listen. Name it. Decide. Then bounce.</text>
+
+<path class="rule" d="M40 402 Q420 400.5 800 402"/>
+<text x="420" y="438" font-size="21" class="foot">Fix Your Sound  /  Field Notes</text>
+</svg>

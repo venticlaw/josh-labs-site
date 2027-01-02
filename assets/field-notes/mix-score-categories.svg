@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="t d">
+<title id="t">A score should point somewhere</title>
+<desc id="d">A hand-drawn note: a score on its own is vague. Split into frequency, loudness, stereo, dynamics, and references, it points to the next decision.</desc>
+<style>
+.i{fill:none;stroke:#2a211c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#2a211c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.g{fill:none;stroke:#2a211c;stroke-width:1.3;stroke-linecap:round;opacity:.45}
+.r{fill:none;stroke:#9b3a26;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rule{fill:none;stroke:#d6c5b2;stroke-width:1.6}
+text{font-family:'Chalkboard SE','Marker Felt','Bradley Hand','Segoe Print','Comic Sans MS',cursive;text-anchor:middle;fill:#2a211c}
+.rust{fill:#9b3a26}.teal{fill:#25665f}.foot{fill:#5c4f47}
+</style>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#d8c7b3"/></pattern>
+<path id="bx" vector-effect="non-scaling-stroke" d="M-.012 .006 Q.48 -.01 1.01 .002 M1.004 -.014 Q.995 .52 1.002 1.014 M1.012 .996 Q.52 1.01 -.01 .994 M.002 1.014 Q.008 .47 -.003 -.016"/>
+<path id="bxg" vector-effect="non-scaling-stroke" d="M.004 .02 Q.52 .01 1.014 .018 M1.014 .006 Q1.008 .48 1.016 1.022 M1.014 1.018 Q.47 1.026 .006 1.012 M.012 1.022 Q.016 .52 .01 .008"/>
+<path id="by" vector-effect="non-scaling-stroke" d="M-.008 -.004 Q.52 .01 1.01 -.006 M.996 -.018 Q1.006 .46 .998 1.016 M1.008 1.006 Q.46 .994 -.01 1.002 M-.002 1.016 Q-.007 .52 .003 -.012"/>
+<path id="byg" vector-effect="non-scaling-stroke" d="M.008 .016 Q.48 .026 1.016 .014 M1.012 .002 Q1.02 .52 1.014 1.02 M1.018 1.022 Q.52 1.012 .008 1.02 M.014 1.02 Q.01 .46 .016 .004"/>
+</defs>
+<rect width="840" height="450" fill="#f7eee2"/><rect width="840" height="450" fill="url(#dots)"/>
+<text x="420" y="64" font-size="36">A score should point somewhere</text>
+<path class="r" d="M132 81 Q180 76 228 80 T324 80 T420 81 T516 79 T612 80 T708 82"/>
+
+<g transform="translate(44 118) scale(220 118)"><use href="#bx" class="i"/><use href="#bxg" class="g"/></g>
+<text x="154" y="168" font-size="27">The score</text>
+<text x="154" y="206" font-size="20" class="rust">Nice, but vague</text>
+
+<path class="r" d="M278 177 Q300 174 322 177 M311 170 L322 177 L311 184"/>
+
+<g transform="translate(338 112) scale(142 48)"><use href="#by" class="s"/><use href="#byg" class="g"/></g>
+<text x="409" y="143" font-size="21" class="rust">Frequency</text>
+<g transform="translate(497 112) scale(142 48)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="568" y="143" font-size="21" class="rust">Loudness</text>
+<g transform="translate(656 112) scale(142 48)"><use href="#by" class="s"/><use href="#byg" class="g"/></g>
+<text x="727" y="143" font-size="21" class="rust">Stereo</text>
+<g transform="translate(417 184) scale(142 48)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="488" y="215" font-size="21" class="rust">Dynamics</text>
+<g transform="translate(576 184) scale(142 48)"><use href="#by" class="s"/><use href="#byg" class="g"/></g>
+<text x="647" y="215" font-size="21" class="rust">References</text>
+
+<text x="568" y="282" font-size="22" class="teal">The categories are the work.</text>
+<text x="420" y="352" font-size="25">Good feedback names the next decision.</text>
+
+<path class="rule" d="M40 402 Q420 400.5 800 402"/>
+<text x="420" y="438" font-size="21" class="foot">Fix Your Sound  /  Field Notes</text>
+</svg>

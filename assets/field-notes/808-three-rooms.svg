@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="t d">
+<title id="t">Same 808, different rooms</title>
+<desc id="d">One 808 heard in three places: it feels huge in the studio, gone on a phone, and bottom-heavy in a car.</desc>
+<style>
+.i{fill:none;stroke:#2a211c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#2a211c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.g{fill:none;stroke:#2a211c;stroke-width:1.3;stroke-linecap:round;opacity:.45}
+.r{fill:none;stroke:#9b3a26;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rule{fill:none;stroke:#d6c5b2;stroke-width:1.6}
+text{font-family:'Chalkboard SE','Marker Felt','Bradley Hand','Segoe Print','Comic Sans MS',cursive;text-anchor:middle;fill:#2a211c}
+.rust{fill:#9b3a26}.teal{fill:#25665f}.foot{fill:#5c4f47}
+</style>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#d8c7b3"/></pattern>
+<path id="bx" vector-effect="non-scaling-stroke" d="M-.012 .006 Q.48 -.01 1.01 .002 M1.004 -.014 Q.995 .52 1.002 1.014 M1.012 .996 Q.52 1.01 -.01 .994 M.002 1.014 Q.008 .47 -.003 -.016"/>
+<path id="bxg" vector-effect="non-scaling-stroke" d="M.004 .02 Q.52 .01 1.014 .018 M1.014 .006 Q1.008 .48 1.016 1.022 M1.014 1.018 Q.47 1.026 .006 1.012 M.012 1.022 Q.016 .52 .01 .008"/>
+<path id="by" vector-effect="non-scaling-stroke" d="M-.008 -.004 Q.52 .01 1.01 -.006 M.996 -.018 Q1.006 .46 .998 1.016 M1.008 1.006 Q.46 .994 -.01 1.002 M-.002 1.016 Q-.007 .52 .003 -.012"/>
+<path id="byg" vector-effect="non-scaling-stroke" d="M.008 .016 Q.48 .026 1.016 .014 M1.012 .002 Q1.02 .52 1.014 1.02 M1.018 1.022 Q.52 1.012 .008 1.02 M.014 1.02 Q.01 .46 .016 .004"/>
+</defs>
+<rect width="840" height="450" fill="#f7eee2"/><rect width="840" height="450" fill="url(#dots)"/>
+<text x="420" y="64" font-size="36">Same 808, different rooms</text>
+<path class="r" d="M173 81 Q214 76 255 80 T338 80 T420 81 T502 79 T585 80 T667 82"/>
+
+<g transform="translate(46 104) scale(226 160)"><use href="#bx" class="i"/><use href="#bxg" class="g"/></g>
+<path class="s" d="M139 119 Q160 117 180 118 L179 176 Q160 178 140 177 Z"/>
+<circle class="s" cx="159" cy="136" r="7"/>
+<circle class="s" cx="159" cy="158" r="11"/>
+<text x="159" y="212" font-size="25">Studio</text>
+<text x="159" y="244" font-size="20" class="rust">Feels huge</text>
+
+<g transform="translate(307 104) scale(226 160)"><use href="#by" class="i"/><use href="#byg" class="g"/></g>
+<path class="s" d="M406 119 Q420 117 435 119 L434 176 Q420 178 405 176 Z"/>
+<path class="s" d="M415 168 L425 168"/>
+<text x="420" y="212" font-size="25">Phone</text>
+<text x="420" y="244" font-size="20" class="rust">Feels gone</text>
+
+<g transform="translate(568 104) scale(226 160)"><use href="#bx" class="i"/><use href="#bxg" class="g"/></g>
+<path class="s" d="M638 160 L646 140 Q652 130 664 130 L690 130 Q700 130 706 142 L718 148 Q724 152 724 160 Z"/>
+<circle class="s" cx="658" cy="164" r="8"/>
+<circle class="s" cx="704" cy="164" r="8"/>
+<text x="681" y="212" font-size="25">Car</text>
+<text x="681" y="244" font-size="20" class="rust">Too bottom-heavy</text>
+
+<text x="420" y="316" font-size="25">Loud is not the same as useful.</text>
+<text x="420" y="360" font-size="22" class="teal">Is the bass helping the record translate?</text>
+
+<path class="rule" d="M40 402 Q420 400.5 800 402"/>
+<text x="420" y="438" font-size="21" class="foot">Fix Your Sound  /  Field Notes</text>
+</svg>

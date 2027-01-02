@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="t d">
+<title id="t">From a feeling to a name</title>
+<desc id="d">Four feelings mapped to names: a cloudy beat to mud, tired ears to harshness, bass that is huge at home but gone in the car to low end, and loud but smaller to headroom and loudness.</desc>
+<style>
+.i{fill:none;stroke:#2a211c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#2a211c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.g{fill:none;stroke:#2a211c;stroke-width:1.3;stroke-linecap:round;opacity:.45}
+.r{fill:none;stroke:#9b3a26;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.rule{fill:none;stroke:#d6c5b2;stroke-width:1.6}
+text{font-family:'Chalkboard SE','Marker Felt','Bradley Hand','Segoe Print','Comic Sans MS',cursive;text-anchor:middle;fill:#2a211c}
+.l{text-anchor:start}.rust{fill:#9b3a26}.teal{fill:#25665f}.foot{fill:#5c4f47}
+</style>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#d8c7b3"/></pattern>
+<path id="bx" vector-effect="non-scaling-stroke" d="M-.012 .006 Q.48 -.01 1.01 .002 M1.004 -.014 Q.995 .52 1.002 1.014 M1.012 .996 Q.52 1.01 -.01 .994 M.002 1.014 Q.008 .47 -.003 -.016"/>
+<path id="bxg" vector-effect="non-scaling-stroke" d="M.004 .02 Q.52 .01 1.014 .018 M1.014 .006 Q1.008 .48 1.016 1.022 M1.014 1.018 Q.47 1.026 .006 1.012 M.012 1.022 Q.016 .52 .01 .008"/>
+<path id="by" vector-effect="non-scaling-stroke" d="M-.008 -.004 Q.52 .01 1.01 -.006 M.996 -.018 Q1.006 .46 .998 1.016 M1.008 1.006 Q.46 .994 -.01 1.002 M-.002 1.016 Q-.007 .52 .003 -.012"/>
+<path id="byg" vector-effect="non-scaling-stroke" d="M.008 .016 Q.48 .026 1.016 .014 M1.012 .002 Q1.02 .52 1.014 1.02 M1.018 1.022 Q.52 1.012 .008 1.02 M.014 1.02 Q.01 .46 .016 .004"/>
+</defs>
+<rect width="840" height="450" fill="#f7eee2"/><rect width="840" height="450" fill="url(#dots)"/>
+<text x="420" y="64" font-size="36">From a feeling to a name</text>
+<path class="r" d="M237 81 Q268 77 298 80 T359 80 T420 81 T481 79 T542 80 T603 82"/>
+
+<text x="52" y="112" font-size="20" class="l teal">What you feel</text>
+<text x="675" y="112" font-size="20" class="teal">What to call it</text>
+
+<text x="52" y="158" font-size="21" class="l">The beat feels cloudy</text>
+<path class="r" d="M440 150 Q481 147 522 150 M511 143 L522 150 L511 157"/>
+<g transform="translate(545 130) scale(260 42)"><use href="#by" class="s"/><use href="#byg" class="g"/></g>
+<text x="675" y="158" font-size="21" class="rust">Mud</text>
+
+<text x="52" y="214" font-size="21" class="l">The vocal tires your ears</text>
+<path class="r" d="M440 206 Q481 209 522 206 M511 199 L522 206 L511 213"/>
+<g transform="translate(545 186) scale(260 42)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="675" y="214" font-size="21" class="rust">Harshness</text>
+
+<text x="52" y="270" font-size="21" class="l">Huge at home, gone in the car</text>
+<path class="r" d="M440 262 Q481 259 522 262 M511 255 L522 262 L511 269"/>
+<g transform="translate(545 242) scale(260 42)"><use href="#by" class="s"/><use href="#byg" class="g"/></g>
+<text x="675" y="270" font-size="21" class="rust">Low end</text>
+
+<text x="52" y="326" font-size="21" class="l">Loud, but somehow smaller</text>
+<path class="r" d="M440 318 Q481 321 522 318 M511 311 L522 318 L511 325"/>
+<g transform="translate(545 298) scale(260 42)"><use href="#bx" class="s"/><use href="#bxg" class="g"/></g>
+<text x="675" y="326" font-size="21" class="rust">Headroom + loudness</text>
+
+<text x="420" y="376" font-size="23">Name it first. The move gets easier.</text>
+
+<path class="rule" d="M40 402 Q420 400.5 800 402"/>
+<text x="420" y="438" font-size="21" class="foot">Fix Your Sound  /  Field Notes</text>
+</svg>

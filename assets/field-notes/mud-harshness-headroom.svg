@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="t d">
+<title id="t">Three plain words</title>
+<desc id="d">Three sketches: mud as sounds crowded into the middle and low-mids, harshness as excitement turning painful, and headroom as space left below the ceiling.</desc>
+<style>
+.i{fill:none;stroke:#2a211c;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.s{fill:none;stroke:#2a211c;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.g{fill:none;stroke:#2a211c;stroke-width:1.3;stroke-linecap:round;opacity:.45}
+.r{fill:none;stroke:#9b3a26;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.t{fill:none;stroke:#25665f;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.rule{fill:none;stroke:#d6c5b2;stroke-width:1.6}
+text{font-family:'Chalkboard SE','Marker Felt','Bradley Hand','Segoe Print','Comic Sans MS',cursive;text-anchor:middle;fill:#2a211c}
+.rust{fill:#9b3a26}.teal{fill:#25665f}.foot{fill:#5c4f47}
+</style>
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#d8c7b3"/></pattern>
+<path id="bx" vector-effect="non-scaling-stroke" d="M-.012 .006 Q.48 -.01 1.01 .002 M1.004 -.014 Q.995 .52 1.002 1.014 M1.012 .996 Q.52 1.01 -.01 .994 M.002 1.014 Q.008 .47 -.003 -.016"/>
+<path id="bxg" vector-effect="non-scaling-stroke" d="M.004 .02 Q.52 .01 1.014 .018 M1.014 .006 Q1.008 .48 1.016 1.022 M1.014 1.018 Q.47 1.026 .006 1.012 M.012 1.022 Q.016 .52 .01 .008"/>
+<path id="by" vector-effect="non-scaling-stroke" d="M-.008 -.004 Q.52 .01 1.01 -.006 M.996 -.018 Q1.006 .46 .998 1.016 M1.008 1.006 Q.46 .994 -.01 1.002 M-.002 1.016 Q-.007 .52 .003 -.012"/>
+<path id="byg" vector-effect="non-scaling-stroke" d="M.008 .016 Q.48 .026 1.016 .014 M1.012 .002 Q1.02 .52 1.014 1.02 M1.018 1.022 Q.52 1.012 .008 1.02 M.014 1.02 Q.01 .46 .016 .004"/>
+</defs>
+<rect width="840" height="450" fill="#f7eee2"/><rect width="840" height="450" fill="url(#dots)"/>
+<text x="420" y="64" font-size="36">Three plain words</text>
+<path class="r" d="M252 81 Q280 77 308 80 T364 80 T420 81 T476 79 T532 80 T588 82"/>
+
+<g transform="translate(46 100) scale(226 222)"><use href="#bx" class="i"/><use href="#bxg" class="g"/></g>
+<ellipse class="s" cx="132" cy="152" rx="36" ry="22" transform="rotate(-4 132 152)"/>
+<ellipse class="r" cx="159" cy="160" rx="36" ry="22" transform="rotate(3 159 160)"/>
+<ellipse class="s" cx="186" cy="150" rx="36" ry="22" transform="rotate(-2 186 150)"/>
+<text x="159" y="228" font-size="27">Mud</text>
+<text x="159" y="262" font-size="19" class="rust">crowded middle</text>
+<text x="159" y="290" font-size="19" class="rust">and low-mids</text>
+
+<g transform="translate(307 100) scale(226 222)"><use href="#by" class="i"/><use href="#byg" class="g"/></g>
+<path class="s" d="M334 154 Q350 134 366 154 T398 154 T420 154"/>
+<path class="r" d="M420 154 L430 128 L440 178 L450 122 L460 184 L470 120 L480 186 L490 124 L500 180 L508 150"/>
+<text x="420" y="228" font-size="27">Harshness</text>
+<text x="420" y="262" font-size="19" class="rust">exciting turns</text>
+<text x="420" y="290" font-size="19" class="rust">painful</text>
+
+<g transform="translate(568 100) scale(226 222)"><use href="#bx" class="i"/><use href="#bxg" class="g"/></g>
+<text x="681" y="120" font-size="16" class="rust">ceiling</text>
+<path class="r" stroke-dasharray="9 7" d="M596 128 Q681 126 766 127"/>
+<text x="712" y="152" font-size="16" class="teal">space</text>
+<path class="t" d="M760 134 L760 160 M754 141 L760 133 L766 141 M754 153 L760 161 L766 153"/>
+<g transform="translate(620 166) scale(122 28)"><use href="#by" class="s"/><use href="#byg" class="g"/></g>
+<text x="681" y="228" font-size="27">Headroom</text>
+<text x="681" y="262" font-size="19" class="rust">space before</text>
+<text x="681" y="290" font-size="19" class="rust">the ceiling</text>
+
+<text x="420" y="366" font-size="23">Name the problem before reaching for the fix.</text>
+
+<path class="rule" d="M40 402 Q420 400.5 800 402"/>
+<text x="420" y="438" font-size="21" class="foot">Fix Your Sound  /  Field Notes</text>
+</svg>
