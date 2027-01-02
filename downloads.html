@@ -7,17 +7,17 @@
     <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark">
-    <title>Downloads | Fix Your Sound</title>
-    <meta name="description" content="Download your BassPhat purchase, find installation help, and check plug-in availability.">
-    <meta property="og:title" content="Downloads | Fix Your Sound">
-    <meta property="og:description" content="Check BassPhat availability and find download and installation help from Fix Your Sound.">
+    <title>Get Your Download | Fix Your Sound</title>
+    <meta name="description" content="Get your BassPhat download from your Gumroad receipt, find installation help, and check plug-in availability. No Fix Your Sound account needed.">
+    <meta property="og:title" content="Get Your Download | Fix Your Sound">
+    <meta property="og:description" content="Find your BassPhat download from your Gumroad receipt, plus installation help and plug-in availability from Fix Your Sound.">
     <meta property="og:image" content="https://venticlaw.github.io/josh-labs-site/assets/brand/fys-header-mark.png">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="assets/brand/fys-header-mark.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261224-studio">
+    <link rel="stylesheet" href="css/site.css?v=20270101-faq">
   </head>
   <body class="launch-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -31,18 +31,24 @@
         <a href="index.html#products">Products</a>
         <a href="founder.html">About</a>
         <a href="support.html">Support</a>
-        <a class="nav-cta" href="downloads.html" aria-current="page">Downloads</a>
+        <a class="nav-cta" href="downloads.html" aria-current="page">Get Your Download</a>
       </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
       <section class="section access-layout" id="request-access" aria-labelledby="access-title">
         <div class="launch-copy">
-          <h1 id="access-title">Downloads</h1>
-          <p class="lede">Already bought BassPhat? Get the installer from your Gumroad receipt or library. Use the installation guide to get up and running in Logic Pro.</p>
+          <h1 id="access-title">Get your BassPhat download</h1>
+          <p class="lede">Your installer comes with your Gumroad purchase. Start with your receipt.</p>
+          <ol class="install-steps receipt-steps">
+            <li><strong>Open your Gumroad receipt.</strong> Gumroad emails it to the address you used at checkout.</li>
+            <li><strong>Select View content.</strong> This opens your BassPhat download on Gumroad.</li>
+            <li><strong>Enter your checkout email if Gumroad asks.</strong> Use the same email you entered when you bought.</li>
+          </ol>
+          <p class="no-account-note"><strong>There is no Fix Your Sound account.</strong> You do not need to sign up or log in here to download BassPhat.</p>
           <div class="hero-actions launch-actions">
-            <a class="button primary" href="https://gumroad.com/library">Open Gumroad library</a>
-            <a class="button secondary" href="install-help.html">Install BassPhat</a>
+            <a class="button primary" href="install-help.html">Install BassPhat in Logic Pro</a>
+            <a class="button secondary" href="#missing-receipt">I can’t find my receipt</a>
           </div>
           <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
         </div>
@@ -57,8 +63,38 @@
         </aside>
       </section>
 
+      <section class="section lineup-section" id="missing-receipt" aria-labelledby="missing-receipt-title">
+        <div class="section-head"><h2 id="missing-receipt-title">Can’t find your receipt?</h2></div>
+        <p class="launch-detail">Search your inbox and junk folder for a message from Gumroad, and check any other email address you may have used at checkout. Gumroad’s help articles cover both cases.</p>
+        <div class="launch-links">
+          <a class="button secondary" href="https://gumroad.com/help/article/199-how-do-i-access-my-purchase" target="_blank" rel="noopener">How to access your purchase<span class="visually-hidden"> (Gumroad help, opens in new tab)</span></a>
+          <a class="button secondary" href="https://gumroad.com/help/article/212-i-never-received-a-receipt" target="_blank" rel="noopener">I never received a receipt<span class="visually-hidden"> (Gumroad help, opens in new tab)</span></a>
+          <a class="button secondary" href="support.html">Still stuck? Contact support</a>
+        </div>
+      </section>
+
+      <section class="section lineup-section download-secondary" id="gumroad-library" aria-labelledby="library-title">
+        <div class="section-head"><h2 id="library-title">Optional: Gumroad Library</h2></div>
+        <p class="launch-detail">If you already use a Gumroad account, your purchase may also appear in your Gumroad Library. That is a Gumroad account, not a Fix Your Sound account, and it is not required.</p>
+        <div class="launch-links">
+          <a class="button secondary" href="https://gumroad.com/library">Open Gumroad library</a>
+        </div>
+      </section>
+
+      <section class="section lineup-section" id="upgrade-path" aria-labelledby="next-title">
+        <div class="section-head"><h2 id="next-title">Installation &amp; Support</h2></div>
+        <p class="launch-detail">Downloaded but not sure what comes next? Install help walks through Logic Pro. For order or install problems, send support your order email, plug-in name, and macOS and Logic Pro versions.</p>
+        <div class="launch-links">
+          <a class="button secondary" href="install-help.html">Install in Logic Pro</a>
+          <a class="button secondary" href="assets/guides/BassPhat-Installation-Guide.pdf" download>Download the installation guide (PDF)</a>
+          <a class="button secondary" href="support.html">Get support</a>
+          <a class="button secondary" href="refunds.html">Purchase help</a>
+        </div>
+      </section>
+
       <section class="section lineup-section" id="lite-downloads" aria-labelledby="lite-title">
-        <div class="section-head"><h2 id="lite-title">Find your plug-in</h2></div>
+        <div class="section-head"><h2 id="lite-title">Other plug-ins</h2></div>
+        <p class="launch-detail">These are separate from the BassPhat receipt steps above. Your Mix Trash Lite is beta access by request, and Plugin Suite is not on sale yet.</p>
         <div class="lineup-grid lite-grid">
           <article class="lineup-card">
             <h3>BassPhat</h3>
@@ -70,15 +106,6 @@
             <p>Apply to try the mix feedback plug-in in Logic Pro.</p>
             <a class="button secondary" href="beta.html">Your Mix Trash beta</a>
           </article>
-        </div>
-      </section>
-
-      <section class="section lineup-section" id="upgrade-path" aria-labelledby="next-title">
-        <div class="section-head"><h2 id="next-title">Installation and support</h2></div>
-        <div class="launch-links">
-          <a class="button secondary" href="install-help.html">Install in Logic Pro</a>
-          <a class="button secondary" href="assets/guides/BassPhat-Installation-Guide.pdf" download>Download the installation guide (PDF)</a>
-          <a class="button secondary" href="support.html">Get support</a>
         </div>
       </section>
     </main>

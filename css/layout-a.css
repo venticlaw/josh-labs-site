@@ -1,0 +1,104 @@
+/* Layout A (product-first), approved by Josh 2027-01-01.
+   Opt-in: applies only under body.layout-a (home, BassPhat, Your Mix Trash, Plugin Suite).
+   Layers on css/site.css using its tokens. No copy, hero, color, type or asset changes.
+   Desktop-only rules live in min-width:861px so site.css's own 860px stacking keeps applying on mobile.
+   Ported from design-preview/2027-01-01-layout-directions/concepts.css (A), with the logo tile rebuilt
+   so every outer tile is identical. */
+
+/* ---------- One alignment rule: content top-aligned; actions follow their content ---------- */
+.layout-a .lineup-card,
+.layout-a .blog-card,
+.layout-a .coach-grid article { justify-content: flex-start; }
+.layout-a .coach-grid article,
+.layout-a .blog-card,
+.layout-a .feature-grid article { min-height: 0; }
+.layout-a .lineup-card .button { margin-top: 10px; align-self: flex-start; }
+.layout-a .blog-card .card-link { margin-top: 4px; }
+.layout-a .blog-card:hover { transform: none; }
+.layout-a .split,
+.layout-a .founder-home-card,
+.layout-a .section-head,
+.layout-a .coach-section { align-items: start; }
+.layout-a .bassphat-offer { align-items: start; }
+.layout-a .bassphat-offer > div > :first-child,
+.layout-a .panel > :first-child { margin-top: 0; }
+.layout-a .lineup-card > p,
+.layout-a .lineup-card > h3 { margin-block: 0; }
+.layout-a .launch-detail { margin-top: 0; }
+.layout-a .section-head h2 { text-wrap: balance; }
+
+/* ---------- Logo tile: identical OUTER frame for every home plug-in card ---------- */
+.layout-a .lineup-tile {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  height: 120px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--coal);
+}
+/* Inner light plaque: every <img.lineup-mark> is itself the plaque (same cream surface, radius and
+   fixed rectangle); padding keeps the original artwork inset, object-fit:contain never crops/distorts. */
+.layout-a .lineup-tile .lineup-mark {
+  box-sizing: border-box;
+  flex: 0 1 auto;
+  width: 136px;
+  height: 86px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 6px;
+  background: #f6efe5;
+  border-radius: 6px;
+  object-fit: contain;
+  object-position: center;
+}
+/* Suite: two identical smaller plaques side by side inside the same single outer tile */
+.layout-a .lineup-tile-pair .lineup-mark {
+  width: 114px;
+  height: 72px;
+  max-width: calc(50% - 6px);
+  padding: 5px;
+}
+
+/* ---------- Clean product-first rhythm ---------- */
+.layout-a .lineup-section,
+.layout-a .product-faq,
+.layout-a .coach-section,
+.layout-a .blog-preview { padding-block: clamp(40px, 6vw, 72px); }
+.layout-a .band { padding-block: clamp(40px, 6vw, 72px); }
+.layout-a .section-head { margin-bottom: 22px; }
+.layout-a .section-head h2,
+.layout-a .band h2,
+.layout-a .coach-copy h2,
+.layout-a .founder-home-copy h2 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem); line-height: 1.05; }
+.layout-a .lineup-grid { gap: 20px; }
+.layout-a .lineup-card { gap: 12px; padding: 22px; }
+.layout-a .control-card { border-top: 3px solid #6be1d0; }
+.layout-a .coach-copy,
+.layout-a .coach-grid article { box-shadow: none; }
+.layout-a .coach-grid article { padding: 22px; }
+.layout-a .blog-card { box-shadow: none; padding: 22px; }
+.layout-a .blog-card h3 { font-size: 1.25rem; }
+.layout-a .panel { box-shadow: none; }
+.layout-a .founder-home-photo { box-shadow: none; }
+.layout-a .bassphat-offer { padding: clamp(20px, 3vw, 32px); border-color: rgba(107, 225, 208, 0.4); }
+.layout-a .bassphat-offer > div:last-child { padding: 18px 22px; border: 1px solid var(--line); border-radius: 8px; background: var(--coal); }
+.layout-a .bassphat-offer > div:last-child p { margin: 0 0 4px; }
+.layout-a .faq-details,
+.layout-a .product-faq .faq-intro { max-width: 860px; }
+.layout-a .launch-links { margin-top: 16px; }
+
+@media (min-width: 861px) {
+  .layout-a .split { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 40px; }
+  .layout-a .check-list { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; }
+  .layout-a .check-list li { height: 100%; }
+  .layout-a .coach-section { grid-template-columns: minmax(0, 1fr); }
+  .layout-a .coach-copy { padding: clamp(24px, 3vw, 36px); }
+  .layout-a .coach-copy p:not(.eyebrow) { max-width: 72ch; }
+  .layout-a .founder-home-card { grid-template-columns: 200px minmax(0, 1fr); }
+  .layout-a .bassphat-offer { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 32px; }
+}

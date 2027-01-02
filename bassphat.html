@@ -19,7 +19,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/site.css?v=20261231-measurement">
+    <link rel="stylesheet" href="css/site.css?v=20270101-faq">
+    <link rel="stylesheet" href="css/layout-a.css?v=20270101-layout-a2">
     <link rel="stylesheet" href="css/bassphat-demos.css">
     <script src="js/bassphat-demos.js" defer></script>
     <script src="js/site-measurement.js" defer></script>
@@ -112,7 +113,7 @@
       [data-bassphat-video][hidden] { display: none; }
     </style>
   </head>
-  <body class="launch-page bassphat-page">
+  <body class="launch-page bassphat-page layout-a layout-product">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Fix Your Sound home">
@@ -124,7 +125,7 @@
         <a href="index.html#products">Products</a>
         <a href="founder.html">About</a>
         <a href="support.html">Support</a>
-        <a class="nav-cta" href="downloads.html">Downloads</a>
+        <a class="nav-cta" href="downloads.html">Get Your Download</a>
       </nav>
     </header>
     <main id="main-content" tabindex="-1">
@@ -140,6 +141,7 @@
             </div>
             <p class="launch-compatibility"><a href="compatibility.html">Logic Pro on macOS · Audio Unit</a></p>
             <p class="launch-availability">Buy once. Own your version forever.</p>
+            <p class="launch-faq-link"><a href="#faq">Questions before you buy? Read the BassPhat FAQ</a></p>
           </div>
           <figure class="bassphat-hero-video" id="video">
             <button class="bassphat-video-cover" type="button" data-bassphat-video hidden aria-label="Play Why Your Bass Disappears on Phone Speakers, 2 minutes 13 seconds">
@@ -242,6 +244,60 @@
             <p>Updates within your major version are included. Future major upgrades are optional, and existing owners get preferred pricing.</p>
           </div>
           <div><p class="bassphat-price">$59</p><p>One-time purchase</p><p>Logic Pro on macOS · Audio Unit</p></div>
+        </div>
+      </section>
+
+      <section class="section product-faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-head"><h2 id="faq-title">BassPhat FAQ</h2></div>
+        <p class="faq-intro">Answers about compatibility, price, getting your download, and support.</p>
+        <div class="faq-details">
+          <details>
+            <summary>What do I need to run BassPhat?</summary>
+            <div class="faq-answer">
+              <p>This release is an Audio Unit (AU) plug-in for Logic Pro on macOS. Other hosts and Windows are outside this release.</p>
+              <p>If you want to confirm your exact macOS or Logic Pro version, send both version numbers to support before you buy. See <a href="compatibility.html">compatibility</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What does it cost, and what do I get?</summary>
+            <div class="faq-answer">
+              <p>BassPhat is a $59 one-time purchase on Gumroad. Updates within your major version are included. Future major upgrades are optional, and existing owners get preferred pricing.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What does BassPhat actually do?</summary>
+            <div class="faq-answer">
+              <p>It is a low-end plug-in for kicks, 808s, and bass. PHAT sets how much enhancement you add, Color and Focus shape the character and where it sits, and Sub Lock centers the deepest frequencies. Output and Delta help you check what changed.</p>
+              <p>To judge it in your own mix, replay the same passage at matched loudness and listen on a phone. Results depend on your mix. See the <a href="blog/bassphat-low-end-translates.html">low-end listening guide</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I get my download after I buy?</summary>
+            <div class="faq-answer">
+              <p>Your download comes with your Gumroad purchase. Open the Gumroad receipt email, select View content, and enter your checkout email if Gumroad asks. You do not need a Fix Your Sound account.</p>
+              <p>Lost your receipt? See <a href="downloads.html#missing-receipt">Get your download</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I install it and find it in Logic Pro?</summary>
+            <div class="faq-answer">
+              <p>Quit Logic Pro, open the installer package, and follow the macOS Installer prompts. Reopen Logic Pro and check Plug-In Manager if BassPhat does not appear.</p>
+              <p>On an audio track, choose Audio FX → Audio Units → Fix Your Sound → BassPhat. Full steps are on <a href="install-help.html">Install in Logic Pro</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I get a refund?</summary>
+            <div class="faq-answer">
+              <p>Digital software sales are generally final. Duplicate charges, failed delivery, wrong-product purchases, payment-processor decisions, and exceptions required by applicable law are reviewed. See <a href="refunds.html">purchase help</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What should I send to support?</summary>
+            <div class="faq-answer">
+              <p>For install or compatibility questions, include the plug-in and edition, your macOS and Logic Pro versions, and any error message. For an order question, include the plug-in name and the email you used at checkout.</p>
+              <p><a href="support.html">Go to support</a></p>
+            </div>
+          </details>
         </div>
       </section>
 

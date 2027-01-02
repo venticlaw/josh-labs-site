@@ -3052,3 +3052,118 @@ body, .launch-page {
   text-decoration: underline;
   cursor: pointer;
 }
+
+/* Product FAQs and receipt-first download guidance (2027-01-01). Native details/summary, no JS. */
+.product-faq {
+  padding-block: clamp(32px, 5vw, 60px);
+  scroll-margin-top: 6rem;
+}
+
+.product-faq .faq-intro {
+  max-width: 60ch;
+  margin: 0 0 18px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.faq-details {
+  display: grid;
+  gap: 10px;
+}
+
+.faq-details details {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #111316;
+}
+
+.faq-details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  padding: 12px 16px;
+  font-weight: 800;
+  line-height: 1.35;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-details summary::after {
+  flex: none;
+  color: #6be1d0;
+  font-size: 1.25rem;
+  line-height: 1;
+  content: "+";
+  content: "+" / "";
+}
+
+.faq-details details[open] summary::after {
+  content: "\2212";
+  content: "\2212" / "";
+}
+
+.faq-details .faq-answer {
+  max-width: 68ch;
+  padding: 0 16px 16px;
+  color: var(--muted);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.faq-details .faq-answer p {
+  margin: 0 0 10px;
+}
+
+.faq-details .faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
+.faq-details .faq-answer a {
+  color: var(--paper);
+  text-underline-offset: 3px;
+}
+
+.launch-faq-link {
+  margin: 6px 0 0;
+}
+
+.launch-faq-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--paper);
+  text-underline-offset: 4px;
+}
+
+.no-account-note {
+  max-width: 60ch;
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-left: 4px solid #6be1d0;
+  border-radius: 8px;
+  background: #111316;
+  line-height: 1.5;
+}
+
+.receipt-steps {
+  margin-top: 16px;
+}
+
+.download-secondary .launch-detail {
+  margin-top: 0;
+}
+
+#missing-receipt,
+#gumroad-library,
+#install-support,
+#other-plugins,
+#faq {
+  scroll-margin-top: 6rem;
+}
